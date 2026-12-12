@@ -10,7 +10,7 @@
 <meta property="og:locale" content="ru_RU">
 <meta property="og:title" content="Юрий Рудаев, продюсер игр и контента">
 <meta property="og:description" content="Игры, концепции, реклама и студия с ИИ-агентами. 100 Miles, Wall Smash Run, BallBlox Party, 100+ проектов в Eccentric Games.">
-<meta property="og:image" content="https://crazybloxgames.github.io/portfolio/assets/og-ru.jpg?v=2">
+<meta property="og:image" content="https://crazybloxgames.github.io/portfolio/assets/og-ru.jpg?v=5">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
 <meta property="og:image:alt" content="Руки держат планету из клавиш. Юрий Рудаев, продюсер игр и контента">
@@ -18,9 +18,9 @@
 <link rel="alternate" hreflang="ru" href="https://crazybloxgames.github.io/portfolio/">
 <link rel="alternate" hreflang="en" href="https://crazybloxgames.github.io/portfolio/en.html">
 <meta name="theme-color" content="#131618">
-<link rel="icon" href="assets/icon.svg?v=2" type="image/svg+xml">
-<link rel="icon" href="assets/icon-32.png?v=2" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="assets/icon-180.png?v=2">
+<link rel="icon" href="assets/icon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="assets/icon-32.png?v=3" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png?v=3">
 <link rel="preload" href="fonts/sofia-sans-extra-condensed-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Sofia;src:url(fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2) format("woff2");font-weight:100 1000;font-display:swap}
@@ -50,8 +50,8 @@ main>section{padding-top:var(--gap)}
 @media(max-width:700px){.top{position:relative}.top .lg{position:absolute;right:0;top:calc(100% + 14px);min-height:44px;padding:9px 16px}}
 h1{font-size:clamp(58px,11.2vw,186px);padding:clamp(18px,2.2vw,36px) 0 clamp(18px,1.8vw,30px)}
 h1 span{display:block;color:var(--lamp)}.nb{white-space:nowrap}
-/* имя: Ю = жёлтое IO, д = геймпад; .sr — обычный текст для поиска и чтения вслух */
-h1 .nm{color:inherit}.nm .io{font-style:normal;color:var(--lamp)}.nm .io b{font-weight:inherit;margin-left:.035em}.gp{display:inline-block;width:.7em;height:.61em;fill:var(--lamp);vertical-align:-.12em;margin:0 .018em}
+/* имя: ю = жёлтое .io, как в логотипе; д = геймпад; .sr — обычный текст для поиска и чтения вслух */
+h1 .nm{color:inherit}.nm .io{font-style:normal;color:var(--lamp)}.nm .io b{position:relative;font-weight:inherit;margin-right:.03em}.nm .io b::before{content:"";position:absolute;left:50%;bottom:calc(100% - .2em);width:.185em;height:.165em;border-radius:.075em;background:currentColor;transform:translateX(-50%)}.gp{display:inline-block;width:.68em;height:.61em;fill:var(--lamp);vertical-align:-.12em;margin:0 .018em}.gp mask circle{fill:#000}
 h1 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .kb{position:relative;max-width:2000px;margin:0 auto clamp(14px,1.6vw,28px)}
 .hands{position:relative;aspect-ratio:4/1;overflow:hidden;-webkit-mask:linear-gradient(#0000,#000 12%,#000 84%,#0000),linear-gradient(90deg,#0000,#000 5%,#000 95%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(#0000,#000 12%,#000 84%,#0000) intersect,linear-gradient(90deg,#0000,#000 5%,#000 95%,#0000)}
@@ -60,7 +60,7 @@ h1 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50
 .ksnd{position:absolute;left:50%;bottom:2%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px;border:1px solid #ffc23355;border-radius:999px;background:#131618cc;color:var(--ink);font:600 14px/1.2 Golos,system-ui,sans-serif;cursor:pointer}
 .ksnd:hover{border-color:var(--lamp)}.ksnd:focus-visible{outline:2px solid var(--lamp);outline-offset:3px}.ksnd svg{width:20px;height:20px;fill:none;stroke:var(--lamp);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.ksnd .on,.ksnd[aria-pressed=true] .off{display:none}.ksnd[aria-pressed=true] .on{display:inline}
 @media(max-width:1300px){.ksnd{padding:0;width:44px;height:44px;justify-content:center}.ksnd span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
-@media(prefers-reduced-motion:reduce){.ksnd{display:none}}
+@media(prefers-reduced-motion:reduce){.ksnd,.bar .bs{display:none}}
 @media(max-width:700px){.kb{margin-bottom:0}.hands{aspect-ratio:860/500}.hands .in{width:232.56%;left:-66.3%}.tools{display:flex;justify-content:space-between;padding:2px var(--gut) 22px}.tools svg{width:22px;height:22px}}
 @media(min-width:901px){h1{font-size:clamp(80px,10vw,162px)}h1 span{white-space:nowrap}}
 .lead{max-width:62ch;font-size:clamp(18px,1.4vw,22px)}
@@ -100,18 +100,18 @@ a.g:hover{color:inherit}a.g:hover h3{color:var(--lamp)}
 main>#eccentric{margin-top:var(--gap);padding:clamp(52px,7vw,110px) 0;background:var(--lamp);color:var(--soot)}
 #eccentric a:hover{color:inherit}#eccentric a{text-decoration-color:currentColor}#eccentric :focus-visible{outline-color:var(--soot)}
 .plot{position:relative;margin-top:8px}.plot svg{display:block;width:100%;overflow:visible;touch-action:pan-y}
-.plot text{font:500 15px Golos,sans-serif;fill:#4c3d10}.plot text.n{font-family:var(--d);font-weight:900;fill:var(--soot)}
+.plot text{font:500 15px Golos,sans-serif;fill:#4c3d10}.plot text.n{font-family:var(--d);font-weight:900;fill:var(--soot)}.plot text.t{font-weight:700;fill:var(--soot)}
 .tip{position:absolute;top:0;left:0;z-index:1;pointer-events:none;background:var(--soot);color:#fff;padding:8px 12px;border-radius:4px;font-size:15px;line-height:1.35;white-space:nowrap;opacity:0}
 .src{font-size:14px;color:#4c3d10;max-width:90ch;margin-top:16px}
 .e2{display:grid;grid-template-columns:1fr 1fr;gap:44px clamp(24px,5vw,96px);margin-top:clamp(44px,5vw,80px)}
 .e2 h3{font-size:clamp(40px,4.2vw,68px);line-height:.95;margin-bottom:18px}
 .e2 p+p{margin-top:12px}.e2 p:not(.src){max-width:52ch;font-size:clamp(17px,1.25vw,20px)}
 .bars{display:grid;grid-template-columns:auto 1fr;gap:10px 14px;align-items:center;font-size:16px}
-.bars i{display:flex;align-items:center;gap:8px;font-style:normal;font-weight:600;white-space:nowrap}
+.bars i{font-variant-numeric:tabular-nums;display:flex;align-items:center;gap:8px;font-style:normal;font-weight:600;white-space:nowrap}
 .bars i::before{content:"";height:18px;width:calc((100% - 92px)*var(--v)/100);background:var(--soot);border-radius:0 4px 4px 0;flex:none}
-.show{margin-top:clamp(36px,4.4vw,72px)}.sl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:6px}.sl::-webkit-scrollbar{display:none}
-.s{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(6px,.8vw,14px)}.s img{aspect-ratio:640/376;height:auto;object-fit:cover;border-radius:6px}
-.nav{display:flex;align-items:center;gap:14px;margin-top:14px;font-weight:600}.nav button{width:52px;height:48px;border:0;border-radius:6px;background:var(--soot);color:#fff;font:600 22px Golos,sans-serif;cursor:pointer}.nav button:hover{background:#3d3214}.nav span{min-width:44px;text-align:center}
+.show{margin-top:clamp(36px,4.4vw,72px)}.sl{--g:clamp(6px,.8vw,14px);--c:3;container-type:inline-size;overflow:hidden;border-radius:6px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}.sl:active{cursor:grabbing}
+.belt{display:grid;grid-auto-flow:column;grid-template-rows:repeat(3,auto);grid-auto-columns:calc((100cqw - var(--g)*(var(--c) - 1))/var(--c));gap:var(--g);width:max-content;will-change:transform}.belt img{aspect-ratio:640/376;height:auto;object-fit:cover;border-radius:6px}
+.nav{display:flex;align-items:center;gap:14px;margin-top:14px;font-weight:600}.nav button{width:52px;height:48px;border:0;border-radius:6px;background:var(--soot);color:#fff;font:600 22px Golos,sans-serif;cursor:pointer}.nav button:hover{background:#3d3214}.nav svg{display:block;width:22px;height:22px;margin:auto;fill:currentColor}
 
 /* реклама и баннеры */
 .ads{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.8vw,32px)}
@@ -146,8 +146,8 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 .top>span,.top .xs{display:none}.top nav{flex:1;justify-content:space-between;gap:0}.facts{gap:22px 18px}.facts dd{font-size:15px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts dt{white-space:normal;font-size:clamp(38px,11.4vw,44px)}
 .ads{grid-template-columns:1fr;gap:28px}
 .ban .zoom,.ban .zoom:nth-child(-n+2){grid-column:span 3}.ban .zoom:nth-child(-n+3){grid-column:1/-1}
-.s{grid-template-columns:1fr 1fr}.s img:last-child{display:none}.stack>div{grid-template-columns:1fr}.flag video{height:68vw}.bars{grid-template-columns:1fr;gap:2px}.bars i{margin-bottom:10px}}
-@media(max-height:500px) and (min-width:601px){.s{grid-template-columns:repeat(4,1fr)}.s img:last-child{display:none}}
+.sl{--c:1.7}.stack>div{grid-template-columns:1fr}.flag video{height:68vw}.bars{grid-template-columns:1fr;gap:2px}.bars i{margin-bottom:10px}}
+@media(max-height:500px) and (min-width:601px){.sl{--c:4}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
 /* меню, которое остаётся сверху; --bt: место под плашку Telegram */
@@ -158,16 +158,19 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 .bar nav a{flex:none;padding:12px 10px;font-size:16px;line-height:24px;text-decoration:none;white-space:nowrap}
 .bar nav a[aria-current]{color:var(--lamp);box-shadow:inset 0 -3px 0 var(--lamp)}.bar nav a:focus-visible,.bar .home:focus-visible{outline-offset:-3px}
 .bar nav .lg{color:var(--lamp);font-weight:600}
+.bar .bs{flex:none;width:44px;height:44px;padding:0;border:0;background:none;color:var(--lamp);cursor:pointer;display:grid;place-items:center}.bar .bs svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.bs .on,.bs[aria-pressed=true] .off{display:none}.bs[aria-pressed=true] .on{display:inline}.bar .bs:focus-visible{outline-offset:-3px}
 /* кнопка «написать мне»: появляется, когда прокрутка остановилась */
 .msg{position:fixed;z-index:19;right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));display:grid;justify-items:end;gap:10px;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s,transform .2s,visibility .2s}
 .msg.on{opacity:1;visibility:visible;transform:none}
 .msg button{display:flex;align-items:center;justify-content:center;gap:10px;min-width:56px;height:56px;padding:0 20px;border:0;border-radius:28px;background:var(--lamp);color:var(--soot);font:700 16px Golos,system-ui,sans-serif;cursor:pointer;box-shadow:0 0 0 3px #131618}.msg button:hover{background:#ffd266}
 .msg svg{width:28px;height:28px;flex:none}
 .ways{display:none;gap:8px}.msg.open .ways{display:grid}.ways a{padding:13px 22px;border-radius:26px;background:var(--ink);color:var(--soot);font-weight:700;font-size:17px;line-height:24px;text-align:center;text-decoration:none;box-shadow:0 0 0 3px #131618}.ways a:hover{background:#fff;color:var(--soot)}
-@media(max-width:700px){.bar .w{padding-right:0;gap:8px}.bar nav{margin-left:0;padding-right:var(--gut)}.bar nav .lg{display:none}.msg button{width:56px;padding:0}.msg button span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+@media(max-width:700px){.bar .w{padding-right:6px;gap:8px}.bar nav{margin-left:0;flex:1}.bar nav .lg{display:none}.msg button{width:56px;padding:0}.msg button span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
 @media(hover:none){.bar nav a:not([aria-current]):not(.lg):hover{color:inherit}.msg button:hover{background:var(--lamp)}}
 /* ролики на телефоне: карусель */
 @media(max-width:600px){.ads{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--gut);margin:0 calc(var(--gut)*-1);padding:0 var(--gut);scrollbar-width:none}.ads::-webkit-scrollbar{display:none}.ads figure{flex:0 0 min(64vw,270px);scroll-snap-align:start}}
+/* узкие телефоны: имя не заходит под кнопку языка */
+@media(max-width:385px){h1{font-size:14.4vw}}
 
 </style>
 </head>
@@ -175,7 +178,7 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 <header id="start">
 <div class="w">
 <div class="top"><span>CrazyBlox Games</span><nav aria-label="Разделы"><a href="#about">Обо мне</a><a href="#games">Игры</a><a href="#eccentric">Опыт</a><a class="xs" href="#stack">Стек</a><a href="#banners">Арт</a><a href="#ads">Видео</a><a href="#contact">Контакты</a><a class="lg" href="en.html" hreflang="en" lang="en" title="English version">EN</a></nav></div>
-<h1><span class="sr">Юрий Рудаев</span><span class="nm" aria-hidden="true"><i class="io">I<b>O</b></i>рий Ру<svg class="gp" viewBox="0 0 700 610"><path fill-rule="evenodd" d="M150 30C185 0 235 0 262 30H438C465 0 515 0 550 30C620 60 690 330 698 480C704 600 590 650 540 560L475 440H225L160 560C110 650 -4 600 2 480C10 330 80 60 150 30ZM175 137h60v58h58v60h-58v58h-60v-58h-58v-60h58zM405 275a40 40 0 1 0 80 0a40 40 0 1 0 -80 0zM505 185a40 40 0 1 0 80 0a40 40 0 1 0 -80 0z"/></svg>аев</span><span id="role"></span></h1>
+<h1><span class="sr">Юрий Рудаев</span><span class="nm" aria-hidden="true"><i class="io">.<b>I</b>O</i>рий Ру<svg class="gp" viewBox="0 0 680 610"><mask id="gpm" maskUnits="userSpaceOnUse" x="0" y="0" width="680" height="610"><path fill="#fff" d="M0 0h680v610H0z"/><circle cx="222" cy="470" r="72"/><circle cx="458" cy="470" r="72"/></mask><path mask="url(#gpm)" fill-rule="evenodd" d="M150 34C180 0 238 0 262 26H418C442 0 500 0 530 34C566 80 590 240 606 360C650 372 676 420 680 500C684 590 590 640 540 570L498 490H182L140 570C90 640 -4 590 0 500C4 420 30 372 74 360C90 240 114 80 150 34ZM312 120L294 368H386L368 120Q340 96 312 120ZM173 156h46v43h43v46h-43v43h-46v-43h-43v-46h43zM411 272a29 29 0 1 0 58 0a29 29 0 1 0 -58 0zM459 172a29 29 0 1 0 58 0a29 29 0 1 0 -58 0z"/><circle cx="222" cy="470" r="50"/><circle cx="458" cy="470" r="50"/></svg>аев</span><span id="role"></span></h1>
 </div>
 <div class="kb"><div class="hands" role="img" aria-label="Две руки управляют светящейся планетой, от пальцев идут нити к инструментам: Claude, ChatGPT, Gemini, GitHub, Figma, Unity, JavaScript, Blender, Three.js, DaVinci Resolve"><div class="in" id="hands"><img src="assets/hero-hands.jpg" alt="" width="2880" height="720" fetchpriority="high"><canvas></canvas><svg viewBox="0 0 2000 500" aria-hidden="true"><symbol id="i-claude" viewBox="0 0 24 24"><path d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></symbol><symbol id="i-openai" viewBox="0 0 24 24"><path d="M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z"/></symbol><symbol id="i-googlegemini" viewBox="0 0 24 24"><path d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></symbol><symbol id="i-github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol><symbol id="i-figma" viewBox="0 0 24 24"><path d="M15.852 8.981h-4.588V0h4.588c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.491-4.49 4.491zM12.735 7.51h3.117c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-3.117V7.51zm0 1.471H8.148c-2.476 0-4.49-2.014-4.49-4.49S5.672 0 8.148 0h4.588v8.981zm-4.587-7.51c-1.665 0-3.019 1.355-3.019 3.019s1.354 3.02 3.019 3.02h3.117V1.471H8.148zm4.587 15.019H8.148c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h4.588v8.98zM8.148 8.981c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h3.117V8.981H8.148zM8.172 24c-2.489 0-4.515-2.014-4.515-4.49s2.014-4.49 4.49-4.49h4.588v4.441c0 2.503-2.047 4.539-4.563 4.539zm-.024-7.51a3.023 3.023 0 0 0-3.019 3.019c0 1.665 1.365 3.019 3.044 3.019 1.705 0 3.093-1.376 3.093-3.068v-2.97H8.148zm7.704 0h-.098c-2.476 0-4.49-2.014-4.49-4.49s2.014-4.49 4.49-4.49h.098c2.476 0 4.49 2.014 4.49 4.49s-2.014 4.49-4.49 4.49zm-.097-7.509c-1.665 0-3.019 1.355-3.019 3.019s1.355 3.019 3.019 3.019h.098c1.665 0 3.019-1.355 3.019-3.019s-1.355-3.019-3.019-3.019h-.098z"/></symbol><symbol id="i-unity" viewBox="0 0 24 24"><path d="m12.9288 4.2939 3.7997 2.1929c.1366.077.1415.2905 0 .3675l-4.515 2.6076a.4192.4192 0 0 1-.4246 0L7.274 6.8543c-.139-.0745-.1415-.293 0-.3675l3.7972-2.193V0L1.3758 5.5977V16.793l3.7177-2.1456v-4.3858c-.0025-.1565.1813-.2682.318-.1838l4.5148 2.6076a.4252.4252 0 0 1 .2136.3676v5.2127c.0025.1565-.1813.2682-.3179.1838l-3.7996-2.1929-3.7178 2.1457L12 24l9.6954-5.5977-3.7178-2.1457-3.7996 2.1929c-.1341.082-.3229-.0248-.3179-.1838V13.053c0-.1565.087-.2956.2136-.3676l4.5149-2.6076c.134-.082.3228.0224.3179.1838v4.3858l3.7177 2.1456V5.5977L12.9288 0Z"/></symbol><symbol id="i-javascript" viewBox="0 0 24 24"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></symbol><symbol id="i-blender" viewBox="0 0 24 24"><path d="M12.51 13.214c.046-.8.438-1.506 1.03-2.006a3.424 3.424 0 0 1 2.212-.79c.85 0 1.631.3 2.211.79.592.5.983 1.206 1.028 2.005.045.823-.285 1.586-.865 2.153a3.389 3.389 0 0 1-2.374.938 3.393 3.393 0 0 1-2.376-.938c-.58-.567-.91-1.33-.865-2.152M7.35 14.831c.006.314.106.922.256 1.398a7.372 7.372 0 0 0 1.593 2.757 8.227 8.227 0 0 0 2.787 2.001 8.947 8.947 0 0 0 3.66.76 8.964 8.964 0 0 0 3.657-.772 8.285 8.285 0 0 0 2.785-2.01 7.428 7.428 0 0 0 1.592-2.762 6.964 6.964 0 0 0 .25-3.074 7.123 7.123 0 0 0-1.016-2.779 7.764 7.764 0 0 0-1.852-2.043h.002L13.566 2.55l-.02-.015c-.492-.378-1.319-.376-1.86.002-.547.382-.609 1.015-.123 1.415l-.001.001 3.126 2.543-9.53.01h-.013c-.788.001-1.545.518-1.695 1.172-.154.665.38 1.217 1.2 1.22V8.9l4.83-.01-8.62 6.617-.034.025c-.813.622-1.075 1.658-.563 2.313.52.667 1.625.668 2.447.004L7.414 14s-.069.52-.063.831zm12.09 1.741c-.97.988-2.326 1.548-3.795 1.55-1.47.004-2.827-.552-3.797-1.538a4.51 4.51 0 0 1-1.036-1.622 4.282 4.282 0 0 1 .282-3.519 4.702 4.702 0 0 1 1.153-1.371c.942-.768 2.141-1.183 3.396-1.185 1.256-.002 2.455.41 3.398 1.175.48.391.87.854 1.152 1.367a4.28 4.28 0 0 1 .522 1.706 4.236 4.236 0 0 1-.239 1.811 4.54 4.54 0 0 1-1.035 1.626"/></symbol><symbol id="i-threedotjs" viewBox="0 0 24 24"><path d="M.38 0a.268.268 0 0 0-.256.332l2.894 11.716a.268.268 0 0 0 .01.04l2.89 11.708a.268.268 0 0 0 .447.128L23.802 7.15a.268.268 0 0 0-.112-.45l-5.784-1.667a.268.268 0 0 0-.123-.035L6.38 1.715a.268.268 0 0 0-.144-.04L.456.01A.268.268 0 0 0 .38 0zm.374.654L5.71 2.08 1.99 5.664zM6.61 2.34l4.864 1.4-3.65 3.515zm-.522.12l1.217 4.926-4.877-1.4zm6.28 1.538l4.878 1.404-3.662 3.53zm-.52.13l1.208 4.9-4.853-1.392zm6.3 1.534l4.947 1.424-3.715 3.574zm-.524.12l1.215 4.926-4.876-1.398zm-15.432.696l4.964 1.424-3.726 3.586zM8.047 8.15l4.877 1.4-3.66 3.527zm-.518.137l1.236 5.017-4.963-1.432zm6.274 1.535l4.965 1.425-3.73 3.586zm-.52.127l1.235 5.012-4.958-1.43zm-9.63 2.438l4.873 1.406-3.656 3.523zm5.854 1.687l4.863 1.403-3.648 3.51zm-.54.04l1.214 4.927-4.875-1.4zm-3.896 4.02l5.037 1.442-3.782 3.638z"/></symbol><symbol id="i-davinciresolve" viewBox="0 0 24 24"><path d="M17.621 0 5.977.004c-1.37 0-2.756.345-3.762 1.11a4.925 4.925 0 0 0-1.61 2.003C.233 3.93 0 5.02 0 5.951l.012 12.2c.002 1.604.479 3.057 1.461 4.112.984 1.056 2.462 1.683 4.331 1.691L16.856 24c1.26.005 3.095-.036 4.303-.714 1.075-.605 2.025-1.556 2.497-2.984.278-.84.345-2.084.344-3.147l-.021-11.13c-.002-.888-.15-2.023-.547-2.934-.425-.976-1.181-1.815-2.322-2.425C20.353.26 19.123 0 17.622 0zm0 .93c1.378 0 2.538.295 3.04.565.977.523 1.544 1.166 1.889 1.96.315.721.47 1.793.473 2.572l.018 11.13c.002 1.013-.097 2.257-.298 2.86-.396 1.202-1.146 1.946-2.063 2.462-.814.457-2.612.593-3.82.588l-11.05-.044c-1.657-.007-2.832-.534-3.626-1.386-.792-.851-1.212-2.06-1.212-3.485L.999 5.95c0-.829.196-1.827.474-2.437.345-.757.75-1.207 1.365-1.674C3.585 1.27 4.868.97 6.08.97zm-5.66 3.423c-1.976.089-3.204 1.658-3.214 3.29.019 1.443 1.635 3.481 2.884 4.53.12.099.154.109.33.18.062.025.198-.047.327-.135.36-.245.993-.947 1.648-1.738a7.67 7.67 0 0 0 1.031-1.683c.409-.89.261-1.599.235-1.888a3.983 3.983 0 0 0-.99-1.692 3.36 3.36 0 0 0-2.251-.864zm4.172 7.922a10.185 10.185 0 0 0-3.244.61c-.15.058-.26.1-.374.17-.057.036-.11.135-.105.292.017.433.29 1.278.624 2.27.384 1.135 1.066 2.27 1.844 2.74a3.23 3.23 0 0 0 2.53.342c.832-.243 1.595-.868 1.962-1.546.986-1.818.19-3.548-1.121-4.417-.447-.296-1.133-.445-1.89-.46-.074 0-.15-.002-.226-.001zm-8.432.038a6.201 6.201 0 0 0-.752.047c-.596.078-.932.273-1.29.51a3.177 3.177 0 0 0-1.365 1.979c-.075.552-.086 1.053.033 1.507.433 1.389 1.326 2.222 2.847 2.452.636.028 1.37-.063 1.99-.45 1.269-.782 2.08-3.17 2.412-4.742.053-.176.035-.357-.013-.42-.005-.067-.044-.113-.19-.183-.398-.192-1.32-.417-2.375-.6a7.68 7.68 0 0 0-1.297-.1z"/></symbol><use href="#i-claude" x="356" y="100" width="48" height="48" fill="#D97757"/><use href="#i-openai" x="238" y="167" width="48" height="48" fill="#FFFFFF"/><use href="#i-googlegemini" x="121" y="227" width="48" height="48" fill="#8AB4F8"/><use href="#i-github" x="238" y="287" width="48" height="48" fill="#FFFFFF"/><use href="#i-figma" x="360" y="356" width="48" height="48" fill="#F24E1E"/><use href="#i-unity" x="1589" y="100" width="48" height="48" fill="#FFFFFF"/><use href="#i-javascript" x="1712" y="167" width="48" height="48" fill="#F7DF1E"/><use href="#i-blender" x="1830" y="227" width="48" height="48" fill="#F5792A"/><use href="#i-threedotjs" x="1712" y="287" width="48" height="48" fill="#FFFFFF"/><use href="#i-davinciresolve" x="1589" y="356" width="48" height="48" fill="#FF6B5E"/></svg></div></div><button class="ksnd" id="ksnd" type="button" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="on" d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/><path class="off" d="m17 10 4 4m0-4-4 4"/></svg><span>Выключить звук</span></button></div>
 <div class="tools" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#i-claude" fill="#D97757"/></svg><svg viewBox="0 0 24 24"><use href="#i-openai" fill="#FFFFFF"/></svg><svg viewBox="0 0 24 24"><use href="#i-googlegemini" fill="#8AB4F8"/></svg><svg viewBox="0 0 24 24"><use href="#i-github" fill="#FFFFFF"/></svg><svg viewBox="0 0 24 24"><use href="#i-figma" fill="#F24E1E"/></svg><svg viewBox="0 0 24 24"><use href="#i-unity" fill="#FFFFFF"/></svg><svg viewBox="0 0 24 24"><use href="#i-javascript" fill="#F7DF1E"/></svg><svg viewBox="0 0 24 24"><use href="#i-blender" fill="#F5792A"/></svg><svg viewBox="0 0 24 24"><use href="#i-threedotjs" fill="#FFFFFF"/></svg><svg viewBox="0 0 24 24"><use href="#i-davinciresolve" fill="#FF6B5E"/></svg></div>
@@ -233,16 +236,16 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 </section>
 
 <section id="eccentric"><div class="w">
-<div class="head"><h2>Eccentric Games: было 6 игр, стало 82</h2><div><p><b>Продюсер игр в Eccentric Games (Centrion Games), <span class="nb">октябрь 2023 – январь 2026</span></b></p><p>Искал ниши, придумывал концепции, занимался гейм- и левел-дизайном, вёл художников и разработчиков, готовил игры к выходу и продвигал их.</p></div></div>
+<div class="head"><h2>Eccentric Games</h2><div><p><b>Продюсер игр в Eccentric Games (Centrion Games), <span class="nb">октябрь 2023 – январь 2026</span></b></p><p>Искал ниши, придумывал концепции, занимался гейм- и левел-дизайном, вёл художников и разработчиков, готовил игры к выходу и продвигал их.</p></div></div>
 <div class="plot" id="plot"><div class="tip" id="tip"></div></div>
 <p class="src">Игры Eccentric Studio, которые сейчас открыты на Яндекс Играх, по датам выхода. Удалённых в графике нет. Данные Game Analytics, 12 декабря 2026.</p>
 <div class="show" id="show" role="group" aria-roledescription="слайдер" aria-label="Обложки игр Eccentric Games"><div class="sl" id="sl" tabindex="0"></div>
-<div class="nav"><button type="button" id="sp" aria-label="Предыдущий слайд">←</button><span id="sn" aria-live="off">1 / 4</span><button type="button" id="sx" aria-label="Следующий слайд">→</button></div></div>
+<div class="nav"><button type="button" id="sp" aria-label="Предыдущие обложки">←</button><button type="button" id="sn"></button><button type="button" id="sx" aria-label="Следующие обложки">→</button></div></div>
 <div class="e2">
 <div><h3>Топ-5 Яндекс Игр</h3><p>Пятое место из 18&nbsp;469 разработчиков по числу оценок. Игроки поставили играм студии 578 тысяч.</p></div>
-<div><h3>455 тысяч оценок</h3><p>Собрали игры, которые вышли за время моей работы. Это почти 80% всех оценок студии.</p></div>
-<div><h3>100+ страниц игр</h3><p>Под ключ: тексты, иконки, обложки, скриншоты и ASO.</p><p>Игры студии: <a href="https://yandex.ru/games/developer/131139" target="_blank" rel="noopener">Яндекс Игры</a>, <a href="https://playgama.com/developer/373" target="_blank" rel="noopener">Playgama</a></p></div>
-<div><h3>14 игр с 10&nbsp;000+ оценок</h3><div class="bars">
+<div><h3 data-n>455 тысяч оценок</h3><p>Собрали игры, которые вышли за время моей работы. Это почти 80% всех оценок студии.</p></div>
+<div><h3 data-n>100+ страниц игр</h3><p>Под ключ: тексты, иконки, обложки, скриншоты и ASO.</p><p>Игры студии: <a href="https://yandex.ru/games/developer/131139" target="_blank" rel="noopener">Яндекс Игры</a>, <a href="https://playgama.com/developer/373" target="_blank" rel="noopener">Playgama</a></p></div>
+<div><h3 data-n>14 игр с 10&nbsp;000+ оценок</h3><div class="bars">
 <span>Человек Плейграунд</span><i style="--v:100.0">45 тыс.</i><span>Скрыться из Школы</span><i style="--v:88.1">40 тыс.</i><span>Кошачья Дискотека</span><i style="--v:69.2">31 тыс.</i><span>Мастер меча</span><i style="--v:41.8">19 тыс.</i><span>Фигурное катание</span><i style="--v:41.4">19 тыс.</i></div>
 <p class="src">Пять самых популярных игр, вышедших за время моей работы. Оценки игроков на Яндекс Играх, 12 декабря 2026.</p></div></div>
 </div></section>
@@ -276,7 +279,7 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 </section>
 
 <section id="sites" class="w">
-<div class="head"><h2>Сайты для&nbsp;игр</h2><p>Дизайн, тексты и вёрстка.</p></div>
+<div class="head"><h2>Веб-сайты</h2><p>Лендинги, одностраничники и каталоги: дизайн, тексты и вёрстка.</p></div>
 <div class="sites">
 <a class="g" href="https://crazybloxgames.github.io" target="_blank" rel="noopener"><div class="m"><img src="assets/site-studio.webp" alt="" loading="lazy"></div><h3>Студия CrazyBlox</h3><p>Каталог игр и страницы для издателей</p></a>
 <a class="g" href="https://crazybloxgames.github.io/ballblox/" target="_blank" rel="noopener"><div class="m"><img src="assets/site-ballblox.webp" alt="" loading="lazy"></div><h3>BallBlox Party</h3><p>Питч для издателя</p></a>
@@ -292,8 +295,8 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 </section>
 </main>
 <footer class="w"><span>Юрий Рудаев, 2026</span><a href="?role=producer">Геймдизайн</a><a href="?role=creative">Маркетинг игр</a><a href="?role=ai">ИИ-продакшн</a></footer>
-<div class="bar" id="bar"><div class="w"><a class="home" href="#start" aria-label="К началу"><img src="assets/icon.svg?v=2" alt="" width="30" height="30"></a><nav aria-label="Быстрое меню"></nav></div></div>
-<div class="msg" id="msg"><div class="ways" id="ways"></div><button type="button" aria-expanded="false" aria-controls="ways"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-8l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="currentColor"/><path d="M7 11h.01M12 11h.01M17 11h.01" stroke="#ffc233" stroke-width="2.6" stroke-linecap="round"/></svg><span>Написать мне</span></button></div>
+<div class="bar" id="bar"><div class="w"><a class="home" href="#start" aria-label="К началу"><img src="assets/icon.svg?v=3" alt="" width="30" height="30"></a><nav aria-label="Быстрое меню"></nav><button type="button" class="bs" id="bsnd"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="on" d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/><path class="off" d="m17 10 4 4m0-4-4 4"/></svg></button></div></div>
+<div class="msg" id="msg"><div class="ways" id="ways"></div><button type="button" aria-expanded="false" aria-controls="ways"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-8l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="currentColor"/><path d="M7 11h.01M12 11h.01M17 11h.01" stroke="#ffc233" stroke-width="2.6" stroke-linecap="round"/></svg><span>Связаться</span></button></div>
 <dialog id="box" aria-label="Просмотр картинки"><img alt=""></dialog>
 <script>
 const VIDEOS={"100-miles": "video/100-miles.mp4", "wall-smash-run": "assets/v-wall-smash-run.mp4", "ballblox": "assets/v-ballblox.mp4", "kysh": "assets/v-kysh.mp4", "obby-prison": "video/obby-prison.mp4", "paper-plane-rings": "video/paper-plane-rings.mp4", "egg-tsunami": "video/egg-tsunami.mp4", "speed-gates": "video/speed-gates.mp4", "minecart": "video/minecart.mp4", "raft-runner": "video/raft-runner.mp4", "swipe-crush": "video/swipe-crush.mp4"};
@@ -356,35 +359,58 @@ $$(".ads video").forEach((v,i,A)=>{v.addEventListener("play",()=>A.forEach(o=>o!
 $$("[data-z]").forEach(b=>b.innerHTML=b.dataset.z.split(" ").map(n=>`<button class="zoom" type="button" aria-label="${b.dataset.a}, открыть крупно"><img src="assets/${n}.webp" alt="" loading="lazy"></button>`).join(""));
 const box=$("#box");document.addEventListener("click",e=>{const z=e.target.closest(".zoom");if(z){$("img",box).src=$("img",z).src;box.showModal()}else if(e.target.closest("dialog"))box.close()});
 
-// слайды Eccentric: листаются сами, пока их не тронули
-(()=>{const S=['01 03 04 08 11 14 16 19 20', '02 12 05 23 13 29 06 27 38', '18 26 28 36 40 41 42 47 24', '62 51 52 53 55 57 58 70 73'],sl=$("#sl"),sn=$("#sn"),n=S.length;let k=0,t=0,seen=false,off=calm;
-sl.innerHTML=S.map(s=>`<div class="s">${s.split(" ").map(i=>`<img src="assets/ecs-${i}.webp" alt="" loading="lazy" width="640" height="376">`).join("")}</div>`).join("");
-const go=i=>{k=(i+n)%n;sl.scrollTo({left:k*sl.clientWidth,behavior:calm?"instant":"smooth"})},hold=()=>{off=true;clearInterval(t);t=0},run=()=>{clearInterval(t);t=0;if(!off&&seen)t=setInterval(()=>go(k+1),4000)};
-$("#sp").onclick=()=>{hold();go(k-1)};$("#sx").onclick=()=>{hold();go(k+1)};
-sl.addEventListener("scroll",()=>{const i=Math.round(sl.scrollLeft/sl.clientWidth);sn.textContent=`${i+1} / ${n}`;if(off)k=i});
-["pointerdown","wheel","keydown"].forEach(e=>sl.addEventListener(e,x=>{if(e!=="wheel"||Math.abs(x.deltaX)>Math.abs(x.deltaY))hold()},{passive:true}));
-const b=$("#show");b.addEventListener("mouseenter",()=>{clearInterval(t);t=0});b.addEventListener("mouseleave",run);
-addEventListener("resize",()=>sl.scrollTo({left:k*sl.clientWidth,behavior:"instant"}));
-new IntersectionObserver(e=>{seen=e[0].isIntersecting;run()},{threshold:.4}).observe(b)})();
+// обложки Eccentric: лента едет вправо сама; можно тянуть, листать стрелками и остановить
+(()=>{const S=['01 03 04 08 11 14 16 19 20', '02 12 05 23 13 29 06 27 38', '18 26 28 36 40 41 42 47 24', '62 51 52 53 55 57 58 70 73'],box=$("#show"),sl=$("#sl"),sn=$("#sn"),SPEED=46;
+const one=S.map(s=>{s=s.split(" ");return[0,1,2].map(c=>[0,3,6].map(r=>`<img src="assets/ecs-${s[c+r]}.webp" alt="" loading="lazy" width="640" height="376" draggable="false">`).join("")).join("")}).join("");
+sl.innerHTML=`<div class="belt">${one}${one}</div>`;const belt=sl.firstChild;
+let x=0,to=null,off=calm,seen=false,drag=null,last=0,raf=0,half=1,step=1;
+const size=()=>{const i=belt.children,o=half;step=i[3].offsetLeft-i[0].offsetLeft;half=step*12;if(o>1)x*=half/o;to=null;put()};
+const put=()=>{belt.style.transform=`translate3d(${-((x%half+half)%half)}px,0,0)`};
+const tick=t=>{raf=0;const d=Math.min(50,t-last);last=t;
+ if(to!==null){const k=to-x;if(Math.abs(k)<.5||calm){x=to;to=null}else x+=k*Math.min(1,d*.009)}else if(!off&&!drag)x-=SPEED*Math.max(.5,step/480)*d/1000;
+ put();wake()};
+const wake=()=>{if(!raf&&seen&&(to!==null||(!off&&!drag))){raf=requestAnimationFrame(tick)}};
+const start=()=>{last=performance.now();wake()};
+const label=()=>{sn.innerHTML=off?'<svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z"/></svg>':'<svg viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>';sn.setAttribute("aria-label",off?"Запустить ленту":"Остановить ленту")};
+const move=n=>{to=(to===null?x:to)+n*step;start()};
+$("#sp").onclick=()=>move(-1);$("#sx").onclick=()=>move(1);sn.onclick=()=>{off=!off;to=null;label();start()};
+sl.addEventListener("keydown",e=>{const n={ArrowLeft:-1,ArrowRight:1}[e.key];if(n){e.preventDefault();move(n)}});
+sl.addEventListener("pointerdown",e=>{if(e.button)return;drag={p:e.clientX,x};to=null;sl.setPointerCapture(e.pointerId)});
+sl.addEventListener("pointermove",e=>{if(!drag)return;x=drag.x-(e.clientX-drag.p);put()});
+["pointerup","pointercancel"].forEach(n=>sl.addEventListener(n,()=>{if(drag){drag=null;start()}}));
+new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){$$("img",belt).forEach(i=>i.loading="eager");o.disconnect()}},{rootMargin:"900px"}).observe(box);
+new IntersectionObserver(e=>{seen=e[0].isIntersecting;start()}).observe(box);
+label();size();addEventListener("resize",size)})();
+
+// один раз, когда блок доехал до экрана: fn(0…1)
+const grow=(el,ms,fn,at=.35)=>{if(calm)return fn(1);fn(0);new IntersectionObserver((e,o)=>{if(!e[0].isIntersecting)return;o.disconnect();let s=0;
+ const f=t=>{s=s||t;const k=Math.min(1,(t-s)/ms);fn(k<.5?2*k*k:1-2*(1-k)*(1-k));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)},{threshold:at}).observe(el)};
+// полоски и цифры под графиком
+$$(".bars i").forEach((i,n)=>{const m=i.textContent.match(/^(\d+)(.*)$/),v=parseFloat(i.style.getPropertyValue("--v"));grow(i.parentNode,1100+n*160,k=>{i.style.setProperty("--v",v*k);i.textContent=Math.round(m[1]*k)+m[2]},.5)});
+$$(".e2 h3[data-n]").forEach(h=>{const e=h.firstChild,m=e.data.match(/^(\d+)([^]*)$/);grow(h,1300,k=>e.data=Math.max(1,Math.round(m[1]*k))+m[2],1)});
 
 // график роста каталога: точка = конец месяца
 (()=>{const P=$("#plot"),tip=$("#tip"),D=GROWTH,J=D.findIndex(d=>d[0]==="2023-09"),E=D.length-1,MN="Январь Февраль Март Апрель Май Июнь Июль Август Сентябрь Октябрь Ноябрь Декабрь".split(" ");
 const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("role","img");svg.setAttribute("aria-label","Число игр Eccentric Games на Яндексе: 6 в сентябре 2023, 82 в январе 2026");P.prepend(svg);
 const t=document.createElement("table");t.className="vh";t.innerHTML="<caption>Игр в каталоге</caption>"+D.filter((d,i)=>i===J||i===E||/-12$/.test(d[0])).map(d=>`<tr><th>${d[0]}</th><td>${d[1]}</td></tr>`).join("");P.append(t);
-let X,Y,W,H;
-function draw(){W=P.clientWidth;const sm=W<600,big=sm?64:Math.min(150,W*.1),l=sm?38:big*.62,rr=sm?62:big*.9,top=24;
- H=sm?300:Math.min(470,Math.max(280,W*.34));const bot=H-34;
+let X,Y,W,H,B,big,sm,top=24,K=0;
+function draw(){W=P.clientWidth;sm=W<600;big=sm?64:Math.min(150,W*.1);const l=4,rr=sm?62:big*.9;
+ H=sm?300:Math.min(470,Math.max(280,W*.34));const bot=B=H-34;
  X=i=>l+(W-l-rr)*i/E;Y=v=>bot-(bot-top)*v/82;svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.setAttribute("height",H);
  const p=(a,b)=>D.slice(a,b+1).map((d,i)=>(i?"L":"M")+X(a+i).toFixed(1)+" "+Y(d[1]).toFixed(1)).join("");
- let s=`<line x1="${X(0)}" x2="${X(E)}" y1="${bot}" y2="${bot}" stroke="#1b1608" stroke-opacity=".35"/>`;
+ let s=`<clipPath id="pc"><rect id="pr" x="0" y="-20" height="${H+40}"/></clipPath><text x="${X(0)}" y="14" class="t">Количество игр в каталоге</text><line x1="${X(0)}" x2="${X(E)}" y1="${bot}" y2="${bot}" stroke="#1b1608" stroke-opacity=".35"/>`;
  D.forEach((d,i)=>{if(/-01$/.test(d[0]))s+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle">${d[0].slice(0,4)}</text>`});
- s+=`<path d="${p(J,E)}L${X(E)} ${bot}L${X(J)} ${bot}Z" fill="#1b1608" fill-opacity=".1"/><path d="${p(0,J)}" fill="none" stroke="#1b1608" stroke-opacity=".45" stroke-width="2"/><path d="${p(J,E)}" fill="none" stroke="#1b1608" stroke-width="${sm?3:4}" stroke-linejoin="round" stroke-linecap="round"/>`;
+ s+=`<g clip-path="url(#pc)"><path d="${p(J,E)}L${X(E)} ${bot}L${X(J)} ${bot}Z" fill="#1b1608" fill-opacity=".1"/><path d="${p(0,J)}" fill="none" stroke="#1b1608" stroke-opacity=".45" stroke-width="2"/><path d="${p(J,E)}" fill="none" stroke="#1b1608" stroke-width="${sm?3:4}" stroke-linejoin="round"/></g>`;
  const ly=Y(sm?34:30);
- s+=`<line x1="${X(J)}" x2="${X(J)}" y1="${Y(6)}" y2="${ly}" stroke="#1b1608"/><text x="${X(J)}" y="${ly-10}" text-anchor="middle">${sm?"устроился в студию":"Октябрь 2023, устроился в студию"}</text>`;
- [J,E].forEach(i=>s+=`<circle cx="${X(i)}" cy="${Y(D[i][1])}" r="7" fill="#1b1608" stroke="#ffc233" stroke-width="2"/>`);
- s+=`<text class="n" style="font-size:${big*.8}px" x="${X(0)-8}" y="${bot}" text-anchor="end">6</text><text class="n" style="font-size:${big}px" x="${X(E)+12}" y="${top+big*.62}">82</text>`;
- s+=`<g id="cur" opacity="0"><line y1="${top}" y2="${bot}" stroke="#1b1608" stroke-opacity=".6"/><circle r="6" fill="#1b1608" stroke="#ffc233" stroke-width="2"/></g>`;svg.innerHTML=s}
-draw();addEventListener("resize",draw);
+ s+=`<line x1="${X(J)}" x2="${X(J)}" y1="${Y(6)}" y2="${ly}" stroke="#1b1608"/><text x="${sm?X(0):X(J)}" y="${ly-10}" text-anchor="${sm?"start":"middle"}">${sm?"устроился в студию":"Октябрь 2023, устроился в студию"}</text>`;
+ const dot=(i,id)=>`<circle ${id} cx="${X(i)}" cy="${Y(D[i][1])}" r="7" fill="#1b1608" stroke="#ffc233" stroke-width="2"/>`;
+ s+=dot(J,"")+dot(E,'id="pd"')+`<text class="n" id="pn" style="font-size:${big}px"></text>`;
+ s+=`<g id="cur" opacity="0"><line y1="${top}" y2="${bot}" stroke="#1b1608" stroke-opacity=".6"/><circle r="6" fill="#1b1608" stroke="#ffc233" stroke-width="2"/></g>`;svg.innerHTML=s;at(K)}
+// k: 0 — октябрь 2023, 1 — январь 2026; число едет вместе с концом линии
+function at(k){K=k;const f=J+(E-J)*k,i=Math.min(E-1,Math.floor(f)),v=D[i][1]+(D[i+1][1]-D[i][1])*(f-i),x=X(f),y=Y(v),n=$("#pn",svg),c=$("#pd",svg);
+ $("#pr",svg).setAttribute("width",k<1?x:W);c.setAttribute("cx",x);c.setAttribute("cy",y);
+ n.setAttribute("x",x+12);n.setAttribute("y",Math.min(B-4,y+big*.62));n.textContent=Math.round(v)}
+draw();grow(P,2800,at,.45);addEventListener("resize",draw);
 svg.addEventListener("pointermove",e=>{const b=svg.getBoundingClientRect(),x=e.clientX-b.left,i=Math.max(0,Math.min(E,Math.round((x-X(0))/(X(1)-X(0))))),d=D[i],c=$("#cur",svg);
  c.setAttribute("opacity",1);c.setAttribute("transform",`translate(${X(i)} 0)`);$("circle",c).setAttribute("cy",Y(d[1]));
  const n=d[1]-(i?D[i-1][1]:0);tip.textContent=`${MN[+d[0].slice(5)-1]} ${d[0].slice(0,4)}: ${d[1]} в каталоге`+(n?`, +${n} за месяц`:"");tip.style.opacity=1;
@@ -418,11 +444,14 @@ const dots=[];for(let la=-58;la<84;la+=2.3){const n=Math.round(360/2.3*Math.cos(
 for(let i=0;i<260;i++)dots.push(v(rnd()*360-180,-68-rnd()*20));
 // voxel planet: land is made of key caps that move on their own
 // typing sound: one natural stereo recording in a loop; keys on the planet follow its presses
-const {file:SND,press:PRESS,len:LEN,vol:VOL}={"file":"assets/keys.mp3?v=05741cba","len":5.116,"vol":0.75,"press":[0.055,0.195,0.334,0.479,0.654,0.793,0.923,1.083,1.312,1.457,1.626,1.781,1.921,2.105,2.235,2.365,2.504,2.744,2.933,3.148,3.342,3.841,3.971,4.126,4.26,4.405,4.61,4.739,4.869,5.014]}; // PRESS: press times in seconds, VOL: loudness
-let ac=null,out=null,t0=0,want=true,pos0=-1;
+const {file:SND,press:PRESS,len:LEN,vol:VOL,music:MUS,musicLen:MLEN,musicVol:MVOL}={"music":"assets/late-evening.mp3?v=0cf91848","musicLen":71.9,"musicVol":0.3,"file":"assets/keys.mp3?v=05741cba","len":5.116,"vol":0.75,"press":[0.055,0.195,0.334,0.479,0.654,0.793,0.923,1.083,1.312,1.457,1.626,1.781,1.921,2.105,2.235,2.365,2.504,2.744,2.933,3.148,3.342,3.841,3.971,4.126,4.26,4.405,4.61,4.739,4.869,5.014]}; // PRESS: press times in seconds, VOL: loudness
+let ac=null,out=null,mus=null,t0=0,want=true,pos0=-1;try{want=localStorage.snd!=="0"}catch(e){}
 const audible=()=>want&&on&&!document.hidden;
-const applySound=()=>{if(!ac)return;clearTimeout(applySound.id);if(audible()){ac.resume();out.gain.setTargetAtTime(VOL,ac.currentTime,.12)}else{out.gain.setTargetAtTime(0,ac.currentTime,.06);applySound.id=setTimeout(()=>ac.suspend(),350)}};
-const startSound=async()=>{ac=new(window.AudioContext||window.webkitAudioContext)();out=ac.createGain();out.gain.value=0;out.connect(ac.destination);ac.resume(); /* сразу по нажатию, иначе iOS не даст звук */
+// keys sound only next to the planet, music plays on the whole page and steps aside for a video with sound
+const loud=()=>[...document.querySelectorAll('video')].some(v=>!v.paused&&!v.muted);
+const applySound=()=>{if(!ac)return;clearTimeout(applySound.id);const run=want&&!document.hidden,n=ac.currentTime;if(run)ac.resume();out.gain.setTargetAtTime(audible()?VOL:0,n,audible()?.12:.06);mus.gain.setTargetAtTime(run&&!loud()?MVOL:0,n,run?.5:.06);if(!run)applySound.id=setTimeout(()=>ac.suspend(),350)};
+const loadMusic=async()=>{if(loadMusic.on||!ac)return;loadMusic.on=true;try{const r=await fetch(MUS,{priority:'low'});if(!r.ok)throw 0;const b=await ac.decodeAudioData(await r.arrayBuffer()),n=ac.createBufferSource();n.buffer=b;n.loop=true;if(b.duration>MLEN+.005)n.loopStart=Math.min(1105/44100,b.duration-MLEN);n.loopEnd=n.loopStart+MLEN;n.connect(mus);n.start(0,n.loopStart)}catch(e){loadMusic.on=false}};
+const startSound=async()=>{ac=new(window.AudioContext||window.webkitAudioContext)();out=ac.createGain();out.gain.value=0;out.connect(ac.destination);mus=ac.createGain();mus.gain.value=0;mus.connect(ac.destination);ac.onstatechange=()=>{if(ac&&ac.state==='running')loadMusic()};ac.resume(); /* сразу по нажатию, иначе iOS не даст звук */
  const r=await fetch(SND,{priority:'low'});if(!r.ok)throw 0;const b=await ac.decodeAudioData(await r.arrayBuffer()),n=ac.createBufferSource();n.buffer=b;n.loop=true;n.loopEnd=Math.min(LEN,b.duration);n.connect(out);t0=ac.currentTime+.05;n.start(t0);ac.ready=true};
 const clock=t=>ac&&ac.ready&&audible()&&ac.state==='running'?Math.max(0,ac.currentTime-t0):t;
 const GL='WASDQERF<>{}/+#*01XYZ?!&=;^%$@'.split('').concat(['\u2190','\u2191','\u2192','\u2193']);
@@ -505,15 +534,16 @@ function draw(t){
   T.forEach(([x,y],i)=>{const s=x<1000?1:-1,h=hit[i];dot(x+s*43,y,9+9*h+1.5*Math.sin(t*2+i),.55+.45*h);if(h>.02){c.globalAlpha=h*.75;c.strokeStyle='#ffc233';c.lineWidth=2.5;c.shadowColor='#ffc233';c.shadowBlur=16;c.beginPath();c.roundRect(x-41,y-45,82,90,16);c.stroke();c.shadowBlur=0}});
   c.globalAlpha=1;
 }
-const btn=document.querySelector('#ksnd'),lab=btn.querySelector('span');
-const show=()=>{btn.setAttribute('aria-pressed',want);lab.textContent=want?'Выключить звук':'Включить звук'};
+const btn=document.querySelector('#ksnd'),lab=btn.querySelector('span'),bt2=document.querySelector('#bsnd');
+const show=()=>{btn.setAttribute('aria-pressed',want);lab.textContent=want?'Выключить звук':'Включить звук';bt2.setAttribute('aria-pressed',want);bt2.setAttribute('aria-label',lab.textContent)};show();
 const ready=async()=>{if(ac){applySound();return}try{await startSound();applySound()}catch(e){if(ac)ac.close();ac=null;want=false;show();lab.textContent='Звук недоступен'}};
-btn.addEventListener('click',()=>{want=!want;show();if(want||ac)ready()});
+[btn,bt2].forEach(b=>b.addEventListener('click',()=>{want=!want;try{localStorage.snd=want?'1':'0'}catch(e){}show();if(want||ac)ready()}));
+['play','pause','ended','volumechange'].forEach(e=>document.addEventListener(e,applySound,true));
 if(matchMedia('(prefers-reduced-motion: reduce)').matches){draw(0);addEventListener('resize',()=>draw(0));return}
 let on=true,t=0,last=0;document.addEventListener('visibilitychange',applySound);new IntersectionObserver(e=>{on=e[0].isIntersecting;applySound()}).observe(hero);
 // Звук включён сразу. Если браузер не даёт играть до первого действия, он начнётся с первого клика, касания или клавиши.
-ready();
-const EV=['pointerup','touchend','click','keydown'],wake=e=>{if(btn.contains(e.target))return;if(ac)ac.resume().then(()=>{EV.forEach(n=>removeEventListener(n,wake,true));applySound()})};
+if(want)ready();
+const EV=['pointerup','touchend','click','keydown'],wake=e=>{if(btn.contains(e.target)||bt2.contains(e.target))return;if(ac)ac.resume().then(()=>{EV.forEach(n=>removeEventListener(n,wake,true));applySound()})};
 EV.forEach(n=>addEventListener(n,wake,true));
 const loop=n=>{requestAnimationFrame(loop);if(innerWidth<=900&&n-last<30)return; /* телефон: 30 кадров/с */ const d=Math.min(.1,(n-last)/1000);last=n;if(on&&!document.hidden){t+=d;draw(t)}};requestAnimationFrame(loop);
 })();
