@@ -38,6 +38,7 @@ h1 span{display:block;color:var(--lamp)}.nb{white-space:nowrap}
 .lead{max-width:62ch;font-size:clamp(18px,1.4vw,22px)}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px clamp(20px,3vw,56px);margin:clamp(24px,2.6vw,44px) 0 clamp(28px,3vw,52px)}
 .facts dt{font-family:var(--d);font-weight:900;font-size:clamp(44px,4.6vw,76px);line-height:.9;margin-bottom:8px;white-space:nowrap}
+.facts small{display:block;font:700 15px/1.2 Golos,system-ui,sans-serif;color:var(--lamp);margin-bottom:10px}
 .facts dd{color:var(--dim);font-size:16px;line-height:1.4;max-width:32ch}
 
 /* 100 Miles */
@@ -63,9 +64,8 @@ a.g:hover{color:inherit}a.g:hover h3{color:var(--lamp)}
 .where{color:var(--ink)}
 
 /* от идеи до релиза */
-.days{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(12px,1.4vw,24px)}
-.days img{border-radius:6px}.days b{display:block;font-family:var(--d);font-weight:800;font-size:28px;line-height:1;margin:14px 0 6px;color:var(--ink)}
-.days figcaption{color:var(--dim);max-width:40ch}
+.four{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(12px,1.4vw,24px)}
+@media(max-width:900px){.four{grid-template-columns:1fr 1fr;gap:20px 12px}}
 .trend{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.4vw,24px)}.trend img{aspect-ratio:1.55;object-fit:cover;object-position:top}.next{margin-top:clamp(64px,7.5vw,130px)}
 
 /* Eccentric */
@@ -113,7 +113,7 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 @media(min-width:901px){.adw{display:grid;grid-template-columns:1fr 2.1fr;gap:clamp(24px,4vw,72px);align-items:start}}
-@media(max-width:900px){.adw>div:first-child{margin-bottom:24px}.head,.flagt,.e2{grid-template-columns:1fr}.facts,.exp{grid-template-columns:1fr 1fr}.sites{grid-template-columns:1fr 1fr}.sites>:first-child{grid-column:1/-1}@media(max-width:600px){body{font-size:16px}.games,.exp,.days,.trend,.sites{grid-template-columns:1fr}.sites .m{height:56vw}
+@media(max-width:900px){.adw>div:first-child{margin-bottom:24px}.head,.flagt,.e2{grid-template-columns:1fr}.facts,.exp{grid-template-columns:1fr 1fr}.sites{grid-template-columns:1fr 1fr}.sites>:first-child{grid-column:1/-1}@media(max-width:600px){body{font-size:16px}.games,.exp,.trend,.sites{grid-template-columns:1fr}.sites .m{height:56vw}
 .top>span,.top .xs{display:none}.top nav{flex:1;justify-content:space-between;gap:0}.facts{gap:22px 18px}.facts dd{font-size:15px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts dt{white-space:normal;font-size:clamp(38px,11.4vw,44px)}
 .ads{grid-template-columns:1fr;gap:28px}
 .ban .zoom,.ban .zoom:nth-child(-n+2){grid-column:span 3}.ban .zoom:nth-child(-n+3){grid-column:1/-1}
@@ -169,11 +169,12 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 <section id="idea" class="w">
 <div class="head"><h2>Подбор идей</h2><p>Ищу восходящие тренды и новые направления с помощью инструментов аналитики: Game Analytics, Rotrends, ASOMobile. Нахожу свободную нишу и проверяю её прототипом.</p></div>
 <div class="trend" data-z="tr-growth tr-chart tr-genres" data-a="Экран аналитики"></div>
-<div class="head next"><h2>Четыре игры за&nbsp;четыре&nbsp;дня</h2><p>1–4 декабря 2026, от прототипов до релизных сборок: Wall Smash Run, Egg Tsunami Escape, Speed Gates Racing и Paper Plane Rings. Все четыре вышли на Playgama с первой попытки.</p></div>
-<div class="days">
-<figure><img src="assets/wsr-d1.webp" alt="Прототип: герой из кубов ломает стену на пустой дороге" loading="lazy"><figcaption><b>1 декабря, 16:40</b>Wall Smash Run: прототип и проверка механики.</figcaption></figure>
-<figure><img src="assets/wsr-d2.webp" alt="Та же дорога, но уже с домами, деревьями и прохожими" loading="lazy"><figcaption><b>1 декабря, 21:41</b>Город, герой и прокачка.</figcaption></figure>
-<figure><img src="assets/wsr-d3.webp" alt="Готовый пляжный уровень: герой пробивает деревянные стены" loading="lazy"><figcaption><b>3 декабря</b>Локации, магазин, звук и баланс. Релизная сборка готова.</figcaption></figure>
+<div class="head next"><h2>Четыре игры за&nbsp;четыре&nbsp;дня</h2><p>Эксперимент на&nbsp;скорость для студии и&nbsp;ИИ-агентов: 1–4 декабря 2026, от прототипов до релизных сборок. Все четыре игры вышли на Playgama с&nbsp;первой попытки.</p></div>
+<div class="four">
+<a class="g" href="https://playgama.com/game/wall-smash-run" target="_blank" rel="noopener"><div class="m" data-v="wall-smash-run"><img src="assets/wsr-cover.webp" alt="" loading="lazy"></div><h3>Wall Smash Run</h3><p>1–3 декабря</p></a>
+<a class="g" href="https://playgama.com/game/egg-tsunami-escape" target="_blank" rel="noopener"><div class="m" data-v="egg-tsunami"><img src="assets/art-egg.webp" alt="" loading="lazy"></div><h3>Egg Tsunami Escape</h3><p>1–3 декабря</p></a>
+<a class="g" href="https://playgama.com/game/speed-gates-racing" target="_blank" rel="noopener"><div class="m" data-v="speed-gates"><img src="assets/art-gates.webp" alt="" loading="lazy"></div><h3>Speed Gates Racing</h3><p>2–4 декабря</p></a>
+<a class="g" href="https://playgama.com/game/paper-plane-rings" target="_blank" rel="noopener"><div class="m" data-v="paper-plane-rings"><img src="assets/art-plane.webp" alt="" loading="lazy"></div><h3>Paper Plane Rings</h3><p>2–4 декабря</p></a>
 </div>
 </section>
 
@@ -187,9 +188,9 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 <div><h3>Топ-5 Яндекс Игр</h3><p>Пятое место из 18&nbsp;469 разработчиков по числу оценок. Игроки поставили играм студии 578 тысяч.</p></div>
 <div><h3>455 тысяч оценок</h3><p>Собрали игры, которые вышли за время моей работы. Это почти 80% всех оценок студии.</p></div>
 <div><h3>100+ страниц игр</h3><p>Под ключ: тексты, иконки, обложки, скриншоты и ASO.</p><p>Игры студии: <a href="https://yandex.ru/games/developer/131139" target="_blank" rel="noopener">Яндекс Игры</a>, <a href="https://playgama.com/developer/373" target="_blank" rel="noopener">Playgama</a></p></div>
-<div><h3>58 млн запусков на YouTube</h3><div class="bars">
-<span>Epic Sword Battle</span><i style="--v:100">29 млн</i><span>Playground Man</span><i style="--v:38">11 млн</i><span>Ragdoll Racing</span><i style="--v:34.5">10 млн</i><span>Fashion Queen</span><i style="--v:26.2">7,6 млн</i><span>Playground Man Mod</span><i style="--v:3.8">1,1 млн</i></div>
-<p class="src">Пять игр, выпущенных студией за время моей работы. На YouTube Playables вышли позже, в основном в 2026 году.</p></div></div>
+<div><h3>14 игр с 10&nbsp;000+ оценок</h3><div class="bars">
+<span>Человек Плейграунд</span><i style="--v:100.0">45 тыс.</i><span>Скрыться из Школы</span><i style="--v:88.1">40 тыс.</i><span>Кошачья Дискотека</span><i style="--v:69.2">31 тыс.</i><span>Мастер меча</span><i style="--v:41.8">19 тыс.</i><span>Фигурное катание</span><i style="--v:41.4">19 тыс.</i></div>
+<p class="src">Пять самых популярных игр, вышедших за время моей работы. Оценки игроков на Яндекс Играх, 12 декабря 2026.</p></div></div>
 </div></section>
 
 <section id="stack" class="w">
@@ -252,16 +253,12 @@ const R={
 const role=R[Q.get("role")]||R.producer;$("#role").textContent=role[0];$("#lead").textContent=role[1];
 const main=$("main"),end=$("#contact");role[2].forEach(i=>main.insertBefore(document.getElementById(i),end));
 
-const F={
- p:["100+ проектов","выпустил с командой Eccentric Games: идеи, геймдизайн, ведение, страницы и маркетинг"],
- t:["Топ-5","разработчиков Яндекс Игр: Eccentric Games на пятом месте из 18&nbsp;469 по числу оценок"],
- y:["58 млн","запусков на YouTube Playables у пяти игр, выпущенных за время моей работы в Eccentric Games"],
- d:["4 дня","на четыре игры: от прототипов до релизных сборок для Playgama"],
- w:["5 игр за неделю","вышли на Playgama. Код, арт и звук делали ИИ-агенты"],
- x:["10+ лет","делаю игры, приложения и сайты"],
- m:["2 недели","от идеи 100 Miles до первой играбельной версии"]};
-const N={a:"ptyd",b:"tpwd",v:"xpty",g:"dwmp"};
-$("#facts").innerHTML=[...(N.a)].map(k=>`<div><dt>${F[k][0].replace("<","&lt;")}</dt><dd>${F[k][1]}</dd></div>`).join("");
+// цифры в шапке
+$("#facts").innerHTML=[
+ ["Опыт","100+ проектов","выпустил с командой Eccentric Games: идеи, геймдизайн, ведение, страницы и маркетинг"],
+ ["Результат","Топ-5","разработчиков Яндекс Игр: Eccentric Games на пятом месте из 18&nbsp;469 по числу оценок"],
+ ["Аудитория","455 тысяч","оценок на Яндекс Играх у игр, выпущенных за время моей работы в Eccentric Games"],
+ ["Скорость","2 недели","средний срок разработки от идеи до релизного MVP"]].map(([l,a,b])=>`<div><dt><small>${l}</small>${a}</dt><dd>${b}</dd></div>`).join("");
 
 // видео
 const hero=$("#hero"),pb=$("#pause");hero.src=VIDEOS["100-miles"];
