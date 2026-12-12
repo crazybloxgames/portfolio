@@ -3,194 +3,318 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Юрий Рудаев — продюсер и геймдизайнер, креативы, ИИ в геймдеве</title>
-<meta name="description" content="Портфолио Юрия Рудаева: игры студии CrazyBlox, кейсы Eccentric Games, рекламные креативы, баннеры, ИИ-производство игр.">
+<title>Юрий Рудаев, продюсер игр и контента</title>
+<meta name="description" content="Игры, концепции, реклама и студия с ИИ-агентами. 100 Miles, Wall Smash Run, BallBlox Party, 100+ проектов в Eccentric Games.">
+<meta name="theme-color" content="#131618">
+<link rel="icon" href="data:,">
+<link rel="preload" href="fonts/sofia-sans-extra-condensed-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{color-scheme:dark;--bg:#0b0d16;--panel:#141827;--panel2:#1b2033;--ink:#f5f3ee;--muted:#a9adc2;--line:#2c3247;--a:#c9ff70;--b:#9d8cff;--c:#ffb35c}
-*{box-sizing:border-box}html,body{overflow-x:hidden}html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(circle at 85% 0,#251f4f 0,transparent 35%),var(--bg);color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-a{color:inherit}img,video{display:block;max-width:100%}
-.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
-nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;flex-wrap:wrap}
-.brand{font-weight:800;letter-spacing:.02em}
-.navl{display:flex;gap:18px;flex-wrap:wrap;font-size:15px;color:var(--muted)}.navl a{text-decoration:none}.navl a:hover{color:var(--ink)}
-.hero{padding:40px 0 26px}
-.roles{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.roles button{font:inherit;font-size:15px;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--panel);color:var(--muted);cursor:pointer}
-.roles button.on{background:var(--a);color:#11140a;border-color:var(--a);font-weight:700}
-h1{font-size:clamp(34px,5.4vw,62px);line-height:1.04;margin:0 0 16px;letter-spacing:-.02em}
-h1 span{color:var(--a)}
-.lead{font-size:clamp(17px,2vw,20px);color:var(--muted);max-width:760px;margin:0 0 26px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
-.stat b{display:block;font-size:28px;line-height:1.1;color:var(--a)}.stat small{color:var(--muted);font-size:14px}
-.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-.btn{display:inline-block;padding:11px 18px;border-radius:10px;background:var(--a);color:#11140a;font-weight:700;text-decoration:none}
-.btn.g{background:transparent;color:var(--ink);border:1px solid var(--line)}
-section{padding:44px 0;border-top:1px solid var(--line)}
-.sh{display:flex;justify-content:space-between;align-items:end;gap:18px;flex-wrap:wrap;margin-bottom:22px}
-.k{font-size:13px;text-transform:uppercase;letter-spacing:.14em;color:var(--b);font-weight:700}
-h2{font-size:clamp(26px,3.4vw,38px);margin:4px 0 0;line-height:1.1}
-.sh p{color:var(--muted);max-width:520px;margin:0}
-.case{display:grid;grid-template-columns:1.25fr 1fr;gap:26px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;margin-bottom:18px}
-.case.rev{grid-template-columns:1fr 1.25fr}.case.rev .media{order:2}
-.media video,.media img{width:100%;border-radius:12px;background:#000;aspect-ratio:16/9;object-fit:cover}
-.case h3{font-size:26px;margin:6px 0 8px}
-.tag{display:inline-block;font-size:12px;padding:3px 9px;border-radius:999px;background:var(--panel2);color:var(--muted);margin:0 6px 6px 0}
-.tag.nda{color:var(--c);border:1px solid #6b4a1f}
-.nums{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0}.nums div{font-size:14px;color:var(--muted)}.nums b{display:block;font-size:22px;color:var(--ink)}
-.case ul{padding-left:18px;margin:8px 0;color:var(--muted)}.case li{margin:3px 0}
-.links{display:flex;gap:12px;flex-wrap:wrap;font-size:15px;margin-top:10px}.links a{color:var(--a)}
-.thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}.thumbs img{aspect-ratio:9/16;object-fit:cover;border-radius:8px}
-.thumbs.w img{aspect-ratio:16/9}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.card img,.card video{width:100%;aspect-ratio:16/9;object-fit:cover}
-.card .t{padding:12px 14px}.card h4{margin:0 0 4px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:14px}
-.vert{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.vert video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:#000}
-.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:14px}.strip img{aspect-ratio:9/16;object-fit:cover;border-radius:8px}
-.note{font-size:14px;color:var(--muted);margin-top:12px}
-.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.gal img{border-radius:10px;aspect-ratio:16/9;object-fit:cover}
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.sk{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}.sk h4{margin:0 0 8px;font-size:18px}.sk p{margin:0;color:var(--muted);font-size:15px}
-.tl{display:grid;gap:12px}.tl div{display:grid;grid-template-columns:150px 1fr;gap:18px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
-.tl span{color:var(--b);font-weight:700}.tl p{margin:4px 0 0;color:var(--muted);font-size:15px}
-.contact{background:linear-gradient(135deg,#1d2340,#151a2c);border:1px solid var(--line);border-radius:20px;padding:32px}
-footer{padding:28px 0 40px;color:var(--muted);font-size:14px}
-.hide{display:none!important}
-@media(max-width:860px){.case,.case.rev{grid-template-columns:1fr}.case.rev .media{order:0}.stats{grid-template-columns:repeat(2,1fr)}.grid,.gal,.skills{grid-template-columns:1fr 1fr}.strip{grid-template-columns:repeat(3,1fr)}.tl div{grid-template-columns:1fr;gap:4px}}
-@media(max-width:520px){.grid,.gal,.skills{grid-template-columns:1fr}.vert{grid-template-columns:1fr 1fr}}
+@font-face{font-family:Sofia;src:url(fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+@font-face{font-family:Sofia;src:url(fonts/sofia-sans-extra-condensed-cyrillic-wght-normal.woff2) format("woff2");font-weight:100 1000;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Golos;src:url(fonts/golos-text-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Golos;src:url(fonts/golos-text-cyrillic-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+:root{color-scheme:dark;--bg:#131618;--ink:#f3f0e8;--dim:#a9aaa4;--lamp:#ffc233;--soot:#1b1608;--gut:clamp(16px,4vw,64px);--gap:clamp(64px,9vw,136px);--d:Sofia,"Arial Narrow",Impact,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Golos,system-ui,"Segoe UI",sans-serif;overflow-x:clip}
+img,video{display:block;width:100%;height:auto}figure,h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
+a{color:inherit;text-decoration-color:var(--lamp);text-decoration-thickness:2px;text-underline-offset:.22em}a:hover{color:var(--lamp)}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:4px}
+.w{max-width:1600px;margin-left:auto;margin-right:auto;padding-left:var(--gut);padding-right:var(--gut)}
+h1,h2{font-family:var(--d);font-weight:900;line-height:.88;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(50px,7.2vw,120px)}
+h3{font-family:var(--d);font-weight:800;font-size:clamp(30px,2.6vw,42px);line-height:1}
+.dim{color:var(--dim)}p{text-wrap:pretty}
+.head{display:grid;grid-template-columns:1.15fr 1fr;gap:20px clamp(24px,5vw,96px);align-items:end;margin-bottom:clamp(24px,3.2vw,48px)}
+.head p{max-width:58ch;font-size:clamp(17px,1.25vw,20px)}.head p+p{margin-top:14px}
+main>section{padding-top:var(--gap)}
+
+/* шапка */
+.top{display:flex;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;padding-top:20px;font-size:16px}
+.top>span{padding:8px 0}
+.top nav{display:flex;flex-wrap:wrap;gap:0 22px}.top a{text-decoration:none;padding:8px 0}
+h1{font-size:clamp(58px,11.2vw,186px);padding:clamp(18px,2.2vw,36px) 0 clamp(18px,1.8vw,30px)}
+h1 span{display:block;color:var(--lamp)}.nb{white-space:nowrap}
+@media(min-width:901px){h1{font-size:clamp(80px,10vw,162px)}h1 span{white-space:nowrap}}
+.lead{max-width:62ch;font-size:clamp(18px,1.4vw,22px)}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:24px clamp(20px,3vw,56px);margin:clamp(24px,2.6vw,44px) 0 clamp(28px,3vw,52px)}
+.facts dt{font-family:var(--d);font-weight:900;font-size:clamp(44px,4.6vw,76px);line-height:.9;margin-bottom:8px;white-space:nowrap}
+.facts dd{color:var(--dim);font-size:16px;line-height:1.4;max-width:32ch}
+
+/* 100 Miles */
+.flag{position:relative;background:#000}
+.flag video{height:min(56.25vw,70vh);object-fit:cover;object-position:50% 62%}
+.flagt{display:grid;grid-template-columns:1.15fr 1fr;gap:16px clamp(24px,5vw,96px);padding-top:clamp(20px,2.4vw,36px)}
+.flagt h2{font-size:clamp(84px,13vw,220px)}
+.flagt p{max-width:60ch;font-size:clamp(17px,1.25vw,20px)}.flagt p+p{margin-top:14px}
+.st{color:var(--lamp);font-weight:600}
+.snd{position:absolute;right:var(--gut);bottom:18px;min-height:44px;padding:0 16px;border:0;border-radius:4px;background:rgba(0,0,0,.62);color:#fff;font:600 15px Golos,sans-serif;cursor:pointer}
+
+/* обо мне */
+.exp{display:grid;grid-template-columns:repeat(4,1fr);gap:28px clamp(20px,3vw,56px)}.exp dt{color:var(--lamp);font-weight:600;margin-bottom:10px}.exp dd{color:var(--dim);max-width:38ch}.exp b{display:block;font-family:var(--d);font-weight:800;font-size:clamp(28px,2.2vw,36px);line-height:1;color:var(--ink);margin-bottom:10px}
+
+/* игры */
+.games{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,3.4vw,56px) clamp(16px,1.8vw,32px)}
+.g{display:block;text-decoration:none;color:inherit}
+.m{position:relative;aspect-ratio:16/9;overflow:hidden;background:#000;border-radius:6px}
+.m img,.m video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.m video{opacity:0;transition:opacity .25s}.m video.on{opacity:1}
+.g h3{margin:14px 0 5px}.g p{color:var(--dim);max-width:56ch}
+a.g:hover{color:inherit}a.g:hover h3{color:var(--lamp)}
+.where{color:var(--ink)}
+
+/* от идеи до релиза */
+.days{display:grid;grid-template-columns:1fr 1fr 1fr;gap:clamp(12px,1.4vw,24px)}
+.days img{border-radius:6px}.days b{display:block;font-family:var(--d);font-weight:800;font-size:28px;line-height:1;margin:14px 0 6px;color:var(--ink)}
+.days figcaption{color:var(--dim);max-width:40ch}
+.trend{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.4vw,24px)}.trend img{aspect-ratio:1.55;object-fit:cover;object-position:top}.next{margin-top:clamp(64px,7.5vw,130px)}
+
+/* Eccentric */
+main>#eccentric{margin-top:var(--gap);padding:clamp(52px,7vw,110px) 0;background:var(--lamp);color:var(--soot)}
+#eccentric a:hover{color:inherit}#eccentric a{text-decoration-color:currentColor}#eccentric :focus-visible{outline-color:var(--soot)}
+.plot{position:relative;margin-top:8px}.plot svg{display:block;width:100%;overflow:visible;touch-action:pan-y}
+.plot text{font:500 15px Golos,sans-serif;fill:#4c3d10}.plot text.n{font-family:var(--d);font-weight:900;fill:var(--soot)}
+.tip{position:absolute;top:0;left:0;z-index:1;pointer-events:none;background:var(--soot);color:#fff;padding:8px 12px;border-radius:4px;font-size:15px;line-height:1.35;white-space:nowrap;opacity:0}
+.src{font-size:14px;color:#4c3d10;max-width:90ch;margin-top:16px}
+.e2{display:grid;grid-template-columns:1fr 1fr;gap:44px clamp(24px,5vw,96px);margin-top:clamp(44px,5vw,80px)}
+.e2 h3{font-size:clamp(40px,4.2vw,68px);line-height:.95;margin-bottom:18px}
+.e2 p+p{margin-top:12px}.e2 p:not(.src){max-width:52ch;font-size:clamp(17px,1.25vw,20px)}
+.bars{display:grid;grid-template-columns:auto 1fr;gap:10px 14px;align-items:center;font-size:16px}
+.bars i{display:flex;align-items:center;gap:8px;font-style:normal;font-weight:600;white-space:nowrap}
+.bars i::before{content:"";height:18px;width:calc((100% - 92px)*var(--v)/100);background:var(--soot);border-radius:0 4px 4px 0;flex:none}
+.show{margin-top:clamp(36px,4.4vw,72px)}.sl{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:6px}.sl::-webkit-scrollbar{display:none}
+.s{flex:0 0 100%;scroll-snap-align:start;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(6px,.8vw,14px)}.s img{aspect-ratio:640/376;height:auto;object-fit:cover;border-radius:6px}
+.nav{display:flex;align-items:center;gap:14px;margin-top:14px;font-weight:600}.nav button{width:52px;height:48px;border:0;border-radius:6px;background:var(--soot);color:#fff;font:600 22px Golos,sans-serif;cursor:pointer}.nav button:hover{background:#3d3214}.nav span{min-width:44px;text-align:center}
+
+/* реклама и баннеры */
+.ads{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,1.8vw,32px)}
+.ads video{aspect-ratio:9/16;object-fit:cover;background:#000;border-radius:6px}
+.ads figcaption{margin-top:12px}.ads b{display:block;font-family:var(--d);font-weight:800;font-size:28px;line-height:1.05}
+.adw p{margin-top:18px;font-size:clamp(17px,1.25vw,20px)}
+.zoom{padding:0;border:0;background:none;cursor:zoom-in;display:block;width:100%}.zoom img{border-radius:6px}
+.ban{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(8px,1vw,18px)}.ban .zoom{grid-column:span 2}.ban .zoom:nth-child(-n+2){grid-column:span 3}
+.ban img{aspect-ratio:16/9;object-fit:cover}
+.sub{margin:clamp(40px,5vw,80px) 0 18px}
+dialog{border:0;padding:0;background:none;max-width:96vw;max-height:94vh;cursor:zoom-out}dialog img{width:auto;max-width:96vw;max-height:94vh;border-radius:6px}dialog::backdrop{background:rgba(8,9,10,.9)}
+
+/* сайты */
+.sites{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:clamp(14px,1.8vw,32px)}
+.sites .m{aspect-ratio:auto;height:clamp(220px,27vw,430px)}.sites .m img{object-position:top}
+
+/* стек */
+.stack{margin-top:clamp(40px,5vw,84px)}
+.stack>div{display:grid;grid-template-columns:minmax(120px,15vw) 1fr;gap:4px 24px;padding:clamp(10px,1vw,18px) 0;align-items:baseline}
+.stack dt{color:var(--dim);font-size:16px}
+.stack dd{font-family:var(--d);font-weight:800;font-size:clamp(31px,4.1vw,66px);line-height:1.02}
+.stack dd span{display:inline-block;margin-right:.42em}.stack dd span:hover{color:var(--lamp)}
+
+#contact{padding-bottom:clamp(56px,7vw,110px)}
+.ct{margin-top:clamp(28px,3.4vw,56px);display:grid;gap:clamp(20px,2.2vw,36px)}.ct dt{color:var(--dim)}.ct a{display:inline-block;font-family:var(--d);font-weight:900;font-size:clamp(44px,7.4vw,128px);line-height:1;color:var(--lamp);text-decoration:none}.ct a:hover{color:var(--ink)}
+footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:34px;color:var(--dim);font-size:15px}footer>*{padding:8px 0}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+@media(min-width:901px){.adw{display:grid;grid-template-columns:1fr 2.1fr;gap:clamp(24px,4vw,72px);align-items:start}}
+@media(max-width:900px){.adw>div:first-child{margin-bottom:24px}.head,.flagt,.e2{grid-template-columns:1fr}.facts,.exp{grid-template-columns:1fr 1fr}.sites{grid-template-columns:1fr 1fr}.sites>:first-child{grid-column:1/-1}@media(max-width:600px){body{font-size:16px}.games,.exp,.days,.trend,.sites{grid-template-columns:1fr}.sites .m{height:56vw}
+.top>span,.top .xs{display:none}.top nav{flex:1;justify-content:space-between;gap:0}.facts{gap:22px 18px}.facts dd{font-size:15px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts dt{white-space:normal;font-size:clamp(38px,11.4vw,44px)}
+.ads{grid-template-columns:1fr;gap:28px}
+.ban .zoom,.ban .zoom:nth-child(-n+2){grid-column:span 3}.ban .zoom:nth-child(-n+3){grid-column:1/-1}
+.s{grid-template-columns:1fr 1fr}.s img:last-child{display:none}.stack>div{grid-template-columns:1fr}.flag video{height:68vw}.bars{grid-template-columns:1fr;gap:2px}.bars i{margin-bottom:10px}}
+@media(max-height:500px) and (min-width:601px){.s{grid-template-columns:repeat(4,1fr)}.s img:last-child{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
 </style>
 </head>
 <body>
-<div class="wrap">
-<nav><div class="brand">Юрий Рудаев</div>
-<div class="navl"><a href="#games">Игры</a><a href="#banners">Баннеры</a><a href="#sites">Сайты</a><a href="#eccentric">Eccentric</a><a href="#contact">Контакты</a></div></nav>
-
-<header class="hero">
-<div class="roles" role="tablist" aria-label="Роль">
-<button data-role="all">Весь профиль</button>
-<button data-role="producer">Продюсер и геймдизайнер</button>
-<button data-role="creative">Креативы и маркетинг игр</button>
-<button data-role="ai">ИИ-генерация в геймдеве</button>
-</div>
-<h1 id="h1">Делаю игры <span>от идеи до стора</span> — быстро и с ИИ</h1>
-<p class="lead" id="lead">Больше 10 лет в играх. Продюсер, геймдизайнер и маркетолог: в Eccentric Games вёл маркетинг портфеля казуальных игр, в своей студии CrazyBlox выпускаю игры с командой ИИ-агентов — от гипотезы до релиза на площадках.</p>
-<div class="stats">
-<div class="stat"><b>100+</b><small>страниц и промо игр в Eccentric Games</small></div>
-<div class="stat"><b>16 + 9</b><small>игр студии на Playgama и в Google Play</small></div>
-<div class="stat"><b>5 игр</b><small>за 2 дня — выпуск на Playgama с ИИ-агентами</small></div>
-<div class="stat"><b>&lt; 1 недели</b><small>от идеи до live (Wall Smash Run)</small></div>
-</div>
-<div class="cta"><a class="btn" href="#contact">Связаться</a><a class="btn g" href="#games">Смотреть работы</a></div>
+<header class="w">
+<div class="top"><span>CrazyBlox Games</span><nav aria-label="Разделы"><a href="#about">Обо мне</a><a href="#games">Игры</a><a href="#eccentric">Опыт</a><a class="xs" href="#stack">Стек</a><a href="#banners">Арт</a><a href="#ads">Видео</a><a href="#contact">Контакты</a></nav></div>
+<h1>Юрий Рудаев<span id="role"></span></h1>
+<p class="lead" id="lead"></p>
+<dl class="facts" id="facts"></dl>
 </header>
 
 <main>
-<!-- ===== ИГРЫ ===== -->
-<section id="games" data-roles="producer ai">
-<div class="sh"><div><div class="k">Игры</div><h2>Свои игры студии CrazyBlox</h2></div><p>Роль: продюсер и геймдизайнер. Код, арт, звук и тесты делает команда ИИ-агентов (Claude, GPT, Gemini) под моим руководством: задачи, приёмка, релиз.</p></div>
-
-<article class="case">
-<div class="media"><video src="assets/wsr.mp4" poster="assets/wsr.webp" muted loop playsinline preload="none" controls></video></div>
-<div><span class="tag">Раннер · Three.js · Playgama</span><span class="tag">2026</span>
-<h3>Wall Smash Run</h3>
-<p>Раннер с ворот-множителей и ломанием стен. Кейс скорости: идея во вторник — игра на площадке через неделю.</p>
-<div class="nums"><div><b>3 дня</b>идея → сдача на модерацию</div><div><b>67</b>коммитов</div><div><b>1-я попытка</b>модерация Playgama</div></div>
-<ul><li>Концепция, геймдизайн, баланс и приёмка — мои</li><li>~15 часов моей работы с ИИ-агентами</li></ul>
-<div class="links"><a href="https://playgama.com/game/wall-smash-run" target="_blank" rel="noopener">Играть на Playgama →</a></div></div>
-</article>
-
-<article class="case rev">
-<div class="media"><video src="assets/ballblox.mp4" poster="assets/ballblox.webp" muted loop playsinline preload="none" controls></video></div>
-<div><span class="tag">Мультиплеер · party</span><span class="tag">5 площадок</span>
-<h3>BallBlox Party</h3>
-<p>Мультиплеерная party-игра в стиле Roblox: 3D-хаб, 4 режима, боты, магазин, задания.</p>
-<div class="nums"><div><b>4</b>режима</div><div><b>5</b>площадок</div><div><b>3D-хаб</b>онлайн</div></div>
-<ul><li>Playgama, Google Play, Amazon, RuStore, itch.io</li><li>Пакет для издателя: one-pager, трейлер, роадмап</li></ul>
-<div class="links"><a href="https://play.google.com/store/apps/details?id=com.crazyblox.ballbloxparty" target="_blank" rel="noopener">Google Play →</a></div></div>
-</article>
-
-<article class="case">
-<div class="media"><img src="assets/swipe-cover.webp" alt="Swipe & Crush" loading="lazy">
-<div class="thumbs"><img src="assets/swipe-1.webp" alt="" loading="lazy"><img src="assets/swipe-2.webp" alt="" loading="lazy"><img src="assets/swipe-3.webp" alt="" loading="lazy"></div></div>
-<div><span class="tag">Симулятор общения</span><span class="tag">Playgama · Amazon · Яндекс</span>
-<h3>Swipe &amp; Crush</h3>
-<p>Игра-симулятор знакомств и переписки. Самая посещаемая игра студии.</p>
-<div class="nums"><div><b>3,9 тыс.</b>запусков первой версии (New Chat) за 30 дней, Playgama</div><div><b>№11</b>в «Top 20 Love Games» Playgama</div></div>
-<div class="links"><a href="https://playgama.com/game/swipe--crush-love-dating-chat-sim" target="_blank" rel="noopener">Играть →</a></div></div>
-</article>
-
-<div class="grid">
-<div class="card"><video src="assets/paperplane.mp4" poster="assets/paperplane.webp" muted loop playsinline preload="none" controls style="aspect-ratio:16/9;object-fit:contain;background:#000"></video><div class="t"><h4>Paper Plane Rings</h4><p>Казуальный флаер · Playgama</p></div></div>
-<div class="card"><img src="assets/egg.webp" alt="" loading="lazy"><div class="t"><h4>Egg Tsunami Escape</h4><p>Раннер · Playgama</p></div></div>
-<div class="card"><img src="assets/gates.webp" alt="" loading="lazy"><div class="t"><h4>Speed Gates Racing</h4><p>Гонки · Playgama</p></div></div>
-<div class="card"><video src="assets/obby.mp4" poster="assets/obby.webp" muted loop playsinline preload="none" controls></video><div class="t"><h4>Obby Prison Escape</h4><p>3D-физика · Playgama, Google Play, YouTube Playables</p></div></div>
-<div class="card"><img src="assets/minecart-banner.webp" alt="" loading="lazy"><div class="t"><h4>Minecart: Gem Sort</h4><p>Головоломка · Google Play</p></div></div>
-<div class="card"><img src="assets/raftrunner-banner.webp" alt="" loading="lazy"><div class="t"><h4>Raft Runner</h4><p>Раннер · скоро на Playgama</p></div></div>
+<div id="miles">
+<div class="flag"><video id="hero" poster="assets/v-100-miles.webp" muted loop playsinline preload="none" aria-label="Геймплей 100 Miles: сплав на плоту, лагерь у костра, Тёмный у причала, маяк в грозу"></video><button class="snd" id="pause" type="button">Пауза</button></div>
+<div class="w flagt"><h2>100 Miles</h2><div>
+<p class="st">Текущий проект, в разработке</p>
+<p>Выживание на плоту: сто миль вниз по реке до погасшего маяка. Днём гребёшь с командой и успеваешь к лагерю до заката. Ночью держишься у костра, потому что за кругом света ходят Тёмные.</p>
+<p>Концепция, сюжет, баланс и продюсирование. Первая играбельная версия готова за две недели. <a href="100-miles/" target="_blank" rel="noopener">Сайт игры</a></p></div></div>
 </div>
-<p class="note">Все игры студии: <a href="https://playgama.com/developer/7707" target="_blank" rel="noopener">Playgama</a> · <a href="https://crazybloxgames.github.io" target="_blank" rel="noopener">сайт CrazyBlox</a></p>
+
+<section id="about" class="w">
+<div class="head"><h2>Обо мне</h2><p>Продюсер и геймдизайнер, больше десяти лет в играх, приложениях и вебе. Веду проект от анализа рынка и концепции до релиза и продвижения: геймдизайн, план производства, работа с командой, страницы в сторах, реклама и видео.</p></div>
+<dl class="exp">
+<div><dt>2026 – сейчас</dt><dd><b>CrazyBlox</b>Основатель, продюсер и геймдизайнер. Казуальные и мультиплеерные игры для веба и мобильных сторов.</dd></div>
+<div><dt>2026 – сейчас</dt><dd><b>TrickyBit Studio</b>Геймдизайнер и продюсер. Казуальные HTML5-игры на Яндекс Играх.</dd></div>
+<div><dt>2023 – 2026</dt><dd><b>Eccentric Games (Centrion Games)</b>Продюсер игр. Ниши, концепции, гейм- и левел-дизайн, выпуск и продвижение.</dd></div>
+<div><dt>2018 – 2023</dt><dd><b>Независимые проекты</b>Продюсер и геймдизайнер. Мобильные и браузерные игры на Unity, Unreal Engine и HTML5.</dd></div>
+</dl>
 </section>
 
-<!-- ===== БАННЕРЫ ===== -->
-<section id="banners" data-roles="creative ai">
-<div class="sh"><div><div class="k">Баннеры</div><h2>Обложки и промо-арт</h2></div><p>Обложки игр студии и промо-арт для Eccentric Games. ИИ-генерация и доработка.</p></div>
-<div class="gal"><img src="assets/paperplane-banner.webp" alt="" loading="lazy"><img src="assets/wsr-cover.webp" alt="" loading="lazy"><img src="assets/hh-eccentric-promo-art.webp" alt="" loading="lazy"></div>
-</section>
-
-<!-- ===== САЙТЫ ===== -->
-<section id="sites" data-roles="producer creative ai">
-<div class="sh"><div><div class="k">Сайты</div><h2>Лендинги и страницы для игр</h2></div><p>Сайты делаем той же командой ИИ-агентов: макет, тексты, вёрстка, адаптив.</p></div>
-<div class="grid">
-<div class="card"><a href="https://crazybloxgames.github.io" target="_blank" rel="noopener"><img src="assets/site-studio.webp" alt="Сайт CrazyBlox" loading="lazy"></a><div class="t"><h4>Сайт студии CrazyBlox</h4><p>Каталог игр со ссылками на сторы, страницы для издателей</p></div></div>
-<div class="card"><img src="assets/site-ballblox.webp" alt="One-pager BallBlox" loading="lazy"><div class="t"><h4>BallBlox Party — one-pager</h4><p>Питч для издателя: RU/EN, PDF</p></div></div>
+<section id="games" class="w">
+<div class="head"><h2>Игры</h2><p>Геймдизайн, баланс, продюсирование и выпуск на площадках.</p></div>
+<div class="games">
+<a class="g" href="https://playgama.com/game/wall-smash-run" target="_blank" rel="noopener"><div class="m" data-v="wall-smash-run"><img src="assets/wsr-cover.webp" alt="" loading="lazy"></div><h3>Wall Smash Run</h3><p>Раннер: выбираешь ворота, копишь силу и пробиваешь стены. <span class="where">Playgama</span></p></a>
+<a class="g" href="https://play.google.com/store/apps/details?id=com.crazyblox.ballbloxparty" target="_blank" rel="noopener"><div class="m" data-v="ballblox"><img src="assets/art-ballblox.webp" alt="" loading="lazy"></div><h3>BallBlox Party</h3><p>Онлайн-вечеринка на шарах: футбол, горячая картошка, гонка над лавой, закраска пола. <span class="where">Пять площадок</span></p></a>
+<a class="g" href="https://yandex.ru/games/app/613368" target="_blank" rel="noopener"><div class="m" data-v="kysh"><img src="assets/kysh-cover.webp" alt="" loading="lazy"></div><h3>Кыш с крыш!</h3><p>Сталкиваешь толпу желейных птиц с крыши. Геймдизайн и разработка. <span class="where">Яндекс Игры</span></p></a>
+<a class="g" href="https://playgama.com/game/prison-escape-push-the-guards" target="_blank" rel="noopener"><div class="m" data-v="obby-prison"><img src="assets/obby.webp" alt="" loading="lazy"></div><h3>Obby Prison Escape</h3><p>Побег из тюрьмы, где охрану сносит физикой. <span class="where">Playgama, Google Play, YouTube Playables</span></p></a>
+<a class="g" href="https://playgama.com/game/paper-plane-rings" target="_blank" rel="noopener"><div class="m" data-v="paper-plane-rings"><img src="assets/art-plane.webp" alt="" loading="lazy"></div><h3>Paper Plane Rings</h3><p>Один бросок бумажного самолёта, дальше ловишь кольца и тянешь до рекорда. <span class="where">Playgama</span></p></a>
+<a class="g" href="https://playgama.com/game/egg-tsunami-escape" target="_blank" rel="noopener"><div class="m" data-v="egg-tsunami"><img src="assets/art-egg.webp" alt="" loading="lazy"></div><h3>Egg Tsunami Escape</h3><p>Хватаешь яйца и бежишь, пока не накрыла волна. <span class="where">Playgama</span></p></a>
+<a class="g" href="https://playgama.com/game/speed-gates-racing" target="_blank" rel="noopener"><div class="m" data-v="speed-gates"><img src="assets/art-gates.webp" alt="" loading="lazy"></div><h3>Speed Gates Racing</h3><p>Гонка, в которой скорость зависит от выбранных ворот. <span class="where">Playgama</span></p></a>
+<a class="g" href="https://play.google.com/store/apps/details?id=games.minecart.gemsortpuzzle" target="_blank" rel="noopener"><div class="m" data-v="minecart"><img src="assets/minecart-banner.webp" alt="" loading="lazy"></div><h3>Minecart: Gem Sort</h3><p>Головоломка: развозишь самоцветы по вагонеткам. <span class="where">Google Play, Playgama</span></p></a>
+<div class="g"><div class="m" data-v="raft-runner"><img src="assets/raftrunner-banner.webp" alt="" loading="lazy"></div><h3>Raft Runner</h3><p>Раннер на плоту: 50 уровней до маяка, крокодилы и гонка с закатом. <span class="where">Скоро</span></p></div>
+<a class="g" href="https://playgama.com/game/swipe--crush-love-dating-chat-sim" target="_blank" rel="noopener"><div class="m" data-v="swipe-crush"><img src="assets/swipe-cover.webp" alt="" loading="lazy"></div><h3>Swipe &amp; Crush</h3><p>Симулятор знакомств: свайпы, переписка и выбор ответа. <span class="where">Playgama</span></p></a>
 </div>
 </section>
 
-<!-- ===== ECCENTRIC ===== -->
-<section id="eccentric" data-roles="producer creative">
-<div class="sh"><div><div class="k">Опыт в студии</div><h2>Eccentric Games, 2023–2026</h2></div><p>Директор по маркетингу и креативный продюсер портфеля казуальных игр на Яндекс Играх: ниши и конкуренты, концепции, гейм- и левел-дизайн, ASO, локализации, страницы и промо.</p></div>
-<article class="case">
-<div class="media"><img src="assets/hh-eccentric-store-pages.webp" alt="" loading="lazy" style="aspect-ratio:auto"></div>
-<div><h3>Портфель на Яндекс Играх</h3>
-<div class="nums"><div><b>100+</b>страниц игр под ключ</div><div><b>4,4★</b>Flying Cats, 2 766 оценок</div><div><b>6</b>языков локализации</div></div>
-<ul><li>Тексты, иконки, обложки, скриншоты, ASO</li><li>«Кыш с крыш!» — геймдизайн и разработка почти полностью мои</li></ul>
-<div class="links"><a href="https://yandex.ru/games/developer/131139" target="_blank" rel="noopener">Игры студии на Яндексе →</a><a href="https://yandex.ru/games/app/613368" target="_blank" rel="noopener">«Кыш с крыш!» →</a></div></div>
-</article>
-</section>
-
-<!-- ===== КАК РАБОТАЮ ===== -->
-<section id="skills" data-roles="producer creative ai">
-<div class="sh"><div><div class="k">Что умею</div><h2>Широкий профиль — одна голова</h2></div></div>
-<div class="skills">
-<div class="sk" data-for="producer"><h4>Продюсер и геймдизайнер</h4><p>Анализ ниши, концепция, механики и баланс, план производства, приёмка сборок, релиз и LiveOps на площадках.</p></div>
-<div class="sk" data-for="creative"><h4>Креативы и маркетинг</h4><p>Видеореклама 9:16, хуки, баннеры и тамбнейлы, страницы сторов и ASO, трейлеры, посты о релизах.</p></div>
-<div class="sk" data-for="ai"><h4>ИИ в геймдеве</h4><p>Команда ИИ-агентов по ролям (dev, арт, звук, QA, маркетинг), генерация картинок, видео и 3D, свои пайплайны.</p></div>
+<section id="idea" class="w">
+<div class="head"><h2>Подбор идей</h2><p>Ищу восходящие тренды и новые направления с помощью инструментов аналитики: Game Analytics, Rotrends, ASOMobile. Нахожу свободную нишу и проверяю её прототипом.</p></div>
+<div class="trend" data-z="tr-growth tr-chart tr-genres" data-a="Экран аналитики"></div>
+<div class="head next"><h2>Четыре игры за&nbsp;четыре&nbsp;дня</h2><p>1–4 декабря 2026, от прототипов до релизных сборок: Wall Smash Run, Egg Tsunami Escape, Speed Gates Racing и Paper Plane Rings. Все четыре вышли на Playgama с первой попытки.</p></div>
+<div class="days">
+<figure><img src="assets/wsr-d1.webp" alt="Прототип: герой из кубов ломает стену на пустой дороге" loading="lazy"><figcaption><b>1 декабря, 16:40</b>Wall Smash Run: прототип и проверка механики.</figcaption></figure>
+<figure><img src="assets/wsr-d2.webp" alt="Та же дорога, но уже с домами, деревьями и прохожими" loading="lazy"><figcaption><b>1 декабря, 21:41</b>Город, герой и прокачка.</figcaption></figure>
+<figure><img src="assets/wsr-d3.webp" alt="Готовый пляжный уровень: герой пробивает деревянные стены" loading="lazy"><figcaption><b>3 декабря</b>Локации, магазин, звук и баланс. Релизная сборка готова.</figcaption></figure>
 </div>
 </section>
 
-<section id="contact">
-<div class="contact"><div class="k">Контакты</div><h2 style="margin-bottom:10px">Открыт к удалённой работе и проектам</h2>
-<p style="color:var(--muted);max-width:640px">Продюсер или геймдизайнер, LiveOps и контент, креативы для игр, ИИ-производство. Готов сделать тестовое.</p>
-<div class="cta"><a class="btn" href="https://t.me/yurius_dev" target="_blank" rel="noopener">Telegram</a><a class="btn g" href="https://crazybloxgames.github.io" target="_blank" rel="noopener">Сайт студии</a></div></div>
+<section id="eccentric"><div class="w">
+<div class="head"><h2>Eccentric Games: было 6 игр, стало 82</h2><div><p><b>Продюсер игр в Eccentric Games (Centrion Games), <span class="nb">октябрь 2023 – январь 2026</span></b></p><p>Искал ниши, придумывал концепции, занимался гейм- и левел-дизайном, вёл художников и разработчиков, готовил игры к выходу и продвигал их.</p></div></div>
+<div class="plot" id="plot"><div class="tip" id="tip"></div></div>
+<p class="src">Игры Eccentric Studio, которые сейчас открыты на Яндекс Играх, по датам выхода. Удалённых в графике нет. Данные Game Analytics, 12 декабря 2026.</p>
+<div class="show" id="show" role="group" aria-roledescription="слайдер" aria-label="Обложки игр Eccentric Games"><div class="sl" id="sl" tabindex="0"></div>
+<div class="nav"><button type="button" id="sp" aria-label="Предыдущий слайд">←</button><span id="sn" aria-live="off">1 / 4</span><button type="button" id="sx" aria-label="Следующий слайд">→</button></div></div>
+<div class="e2">
+<div><h3>Топ-5 Яндекс Игр</h3><p>Пятое место из 18&nbsp;469 разработчиков по числу оценок. Игроки поставили играм студии 578 тысяч.</p></div>
+<div><h3>455 тысяч оценок</h3><p>Собрали игры, которые вышли за время моей работы. Это почти 80% всех оценок студии.</p></div>
+<div><h3>100+ страниц игр</h3><p>Под ключ: тексты, иконки, обложки, скриншоты и ASO.</p><p>Игры студии: <a href="https://yandex.ru/games/developer/131139" target="_blank" rel="noopener">Яндекс Игры</a>, <a href="https://playgama.com/developer/373" target="_blank" rel="noopener">Playgama</a></p></div>
+<div><h3>58 млн запусков на YouTube</h3><div class="bars">
+<span>Epic Sword Battle</span><i style="--v:100">29 млн</i><span>Playground Man</span><i style="--v:38">11 млн</i><span>Ragdoll Racing</span><i style="--v:34.5">10 млн</i><span>Fashion Queen</span><i style="--v:26.2">7,6 млн</i><span>Playground Man Mod</span><i style="--v:3.8">1,1 млн</i></div>
+<p class="src">Пять игр, выпущенных студией за время моей работы. На YouTube Playables вышли позже, в основном в 2026 году.</p></div></div>
+</div></section>
+
+<section id="stack" class="w">
+<div class="head"><h2>Студия <span class="nb">из ИИ-агентов</span></h2><div><p>CrazyBlox: один продюсер и тринадцать ИИ-ролей. Геймдизайн, код, графика, 3D, звук, тестирование и маркетинг.</p><p>Агенты работают в Unity, Blender, Figma и DaVinci Resolve через MCP-серверы. В декабре 2026 студия выпустила пять игр за неделю.</p></div></div>
+<dl class="stack">
+<div><dt>Агенты</dt><dd><span>Claude Code</span><span>ChatGPT</span><span>Codex</span><span>Gemini</span><span>MCP-серверы</span></dd></div>
+<div><dt>Игра и код</dt><dd><span>Unity</span><span>Three.js</span><span>Node.js</span><span>Capacitor</span><span>GitHub</span></dd></div>
+<div><dt>Картинки</dt><dd><span>Nano Banana</span><span>GPT Image</span><span>Figma</span><span>Photoshop</span><span>ComfyUI</span></dd></div>
+<div><dt>3D</dt><dd><span>Blender</span><span>Hunyuan3D</span><span>Mixamo</span></dd></div>
+<div><dt>Видео</dt><dd><span>Google Flow</span><span>Seedance</span><span>DaVinci Resolve</span><span>FFmpeg</span></dd></div>
+<div><dt>Звук</dt><dd><span>ElevenLabs</span><span>Suno</span></dd></div>
+<div><dt>Рынок</dt><dd><span>Game Analytics</span><span>Rotrends</span><span>ASOMobile</span></dd></div>
+<div><dt>Где выпускаю</dt><dd><span>Playgama</span><span>Яндекс Игры</span><span>Google Play</span><span>YouTube Playables</span><span>RuStore</span><span>Amazon</span></dd></div>
+</dl>
+</section>
+
+<section id="banners" class="w">
+<div class="head"><h2>Дизайн баннеров и&nbsp;обложек</h2></div>
+<div class="ban" data-z="rbx-world_of_nukes_01 rbx-wrecked_01 rbx-ant_evolution_01 rbx-world_of_nukes_04 rbx-wrecked_03 rbx-ant_evolution_04 rbx-wrecked_02 rbx-ant_evolution_06 rbx-world_of_nukes_03 rbx-ant_evolution_07 rbx-wrecked_04" data-a="Тамбнейл для игры Roblox"></div>
+</section>
+
+<section id="ads" class="w">
+<div class="adw"><div><h2>Рекламные креативы для&nbsp;игр</h2><p>Идея, сценарий, генерация видео и&nbsp;монтаж.</p></div><div class="ads">
+<figure><video src="assets/px-stampede.mp4" poster="assets/px-stampede.webp" playsinline preload="none" controls></video><figcaption><b>Паника у кассы</b><span class="dim">30 секунд</span></figcaption></figure>
+<figure><video src="assets/px-hen.mp4" poster="assets/px-hen.webp" playsinline preload="none" controls></video><figcaption><b>Куры бастуют</b><span class="dim">30 секунд</span></figcaption></figure>
+<figure><video src="assets/px-packer.mp4" poster="assets/px-packer.webp" playsinline preload="none" controls></video><figcaption><b>Упаковщик</b><span class="dim">47 секунд</span></figcaption></figure>
+</div>
+</div>
+</section>
+
+<section id="sites" class="w">
+<div class="head"><h2>Сайты для&nbsp;игр</h2><p>Дизайн, тексты и вёрстка.</p></div>
+<div class="sites">
+<a class="g" href="https://crazybloxgames.github.io" target="_blank" rel="noopener"><div class="m"><img src="assets/site-studio.webp" alt="" loading="lazy"></div><h3>Студия CrazyBlox</h3><p>Каталог игр и страницы для издателей</p></a>
+<a class="g" href="https://crazybloxgames.github.io/ballblox/" target="_blank" rel="noopener"><div class="m"><img src="assets/site-ballblox.webp" alt="" loading="lazy"></div><h3>BallBlox Party</h3><p>Питч для издателя</p></a>
+<a class="g" href="100-miles/" target="_blank" rel="noopener"><div class="m"><img src="assets/site-100miles-2.webp" alt="" loading="lazy"></div><h3>100 Miles</h3><p>Сайт-комикс с картой реки</p></a>
+</div>
+</section>
+
+<section id="contact" class="w">
+<h2>Контакты</h2>
+<p class="lead">По вопросам сотрудничества</p>
+<dl class="ct"><div><dt>E-mail</dt><dd><a href="mailto:yurius.bkk@gmail.com">yurius.bkk@gmail.com</a></dd></div>
+<div><dt>Telegram</dt><dd><a href="https://t.me/yurius_dev" target="_blank" rel="noopener">@yurius_dev</a></dd></div></dl>
 </section>
 </main>
-<footer>© 2026 Юрий Рудаев · CrazyBlox</footer>
-</div>
+<footer class="w"><span>Юрий Рудаев, 2026</span><a href="?role=producer">Геймдизайн</a><a href="?role=creative">Маркетинг игр</a><a href="?role=ai">ИИ-продакшн</a></footer>
+<dialog id="box" aria-label="Просмотр картинки"><img alt=""></dialog>
 <script>
-const T={
- all:["Делаю игры <span>от идеи до стора</span> — быстро и с ИИ","Больше 10 лет в играх. Продюсер, геймдизайнер и маркетолог: в Eccentric Games вёл маркетинг портфеля казуальных игр, в своей студии CrazyBlox выпускаю игры с командой ИИ-агентов — от гипотезы до релиза на площадках."],
- producer:["Продюсер и геймдизайнер: <span>игра в сторе за недели</span>","Веду игру от анализа ниши до релиза и обновлений: концепция, механики, баланс, план производства, приёмка, площадки. Мобайл, веб, гиперказуал."],
- creative:["Креативы для игр, <span>которые цепляют с первой секунды</span>","Видеореклама 9:16, баннеры, тамбнейлы, страницы сторов и ASO. В Eccentric Games — промо и страницы для 100+ игр."],
- ai:["ИИ-производство игр: <span>команда агентов вместо отдела</span>","Собрал студию, где код, арт, звук, тесты и маркетинг делают ИИ-агенты по ролям. Я ставлю задачи, принимаю и выпускаю: 5 игр на Playgama за 2 дня."]};
-const order={all:["games","banners","sites","eccentric","skills"],producer:["games","eccentric","sites","skills","banners"],creative:["banners","eccentric","sites","games","skills"],ai:["games","banners","sites","skills","eccentric"]};
-function set(r){if(!T[r])r="all";document.querySelectorAll(".roles button").forEach(b=>b.classList.toggle("on",b.dataset.role===r));
- document.getElementById("h1").innerHTML=T[r][0];document.getElementById("lead").textContent=T[r][1];
- const main=document.querySelector("main"),c=document.getElementById("contact");order[r].forEach(id=>main.insertBefore(document.getElementById(id),c));
- document.querySelectorAll(".sk").forEach(s=>s.style.outline=(r!=="all"&&s.dataset.for===r)?"2px solid var(--a)":"none");}
-document.querySelectorAll(".roles button").forEach(b=>b.onclick=()=>{history.replaceState(null,"","?role="+b.dataset.role);set(b.dataset.role)});
-set(new URLSearchParams(location.search).get("role")||"all");
-document.querySelectorAll("video[loop]").forEach(v=>new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){v.preload="auto";v.play().catch(()=>{})}else v.pause()}),{threshold:.4}).observe(v));
+const VIDEOS={"100-miles": "video/100-miles.mp4", "wall-smash-run": "assets/v-wall-smash-run.mp4", "ballblox": "assets/v-ballblox.mp4", "kysh": "assets/v-kysh.mp4", "obby-prison": "video/obby-prison.mp4", "paper-plane-rings": "video/paper-plane-rings.mp4", "egg-tsunami": "video/egg-tsunami.mp4", "speed-gates": "video/speed-gates.mp4", "minecart": "video/minecart.mp4", "raft-runner": "video/raft-runner.mp4", "swipe-crush": "video/swipe-crush.mp4"};
+const GROWTH=[["2023-04",2],["2023-05",2],["2023-06",3],["2023-07",6],["2023-08",6],["2023-09",6],["2023-10",10],["2023-11",12],["2023-12",16],["2024-01",19],["2024-02",21],["2024-03",23],["2024-04",23],["2024-05",24],["2024-06",26],["2024-07",28],["2024-08",31],["2024-09",34],["2024-10",39],["2024-11",44],["2024-12",50],["2025-01",51],["2025-02",55],["2025-03",59],["2025-04",63],["2025-05",67],["2025-06",69],["2025-07",76],["2025-08",77],["2025-09",81],["2025-10",82],["2025-11",82],["2025-12",82],["2026-01",82]];
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],Q=new URLSearchParams(location.search);
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches,canHover=matchMedia("(hover:hover) and (pointer:fine)").matches;
+
+// роль (?role=producer|creative|ai): вторая строка заголовка, вступление, порядок блоков
+const R={
+ producer:["продюсер игр и контента","Веду игры от анализа рынка и концепции до релиза и продвижения. Больше десяти лет в играх, основатель студии CrazyBlox.",["miles","about","games","idea","eccentric","stack","banners","ads","sites"]],
+ creative:["реклама и маркетинг игр","Придумываю ролики, баннеры и страницы, по которым в игру заходят. Больше десяти лет в играх, два с лишним года был продюсером игр в Eccentric Games.",["miles","about","ads","banners","eccentric","games","sites","stack","idea"]],
+ ai:["ИИ-продакшн игр","Студия, в которой код, арт, звук и тесты делают ИИ-агенты. Концепции, постановка задач и контроль качества.",["miles","about","stack","games","idea","ads","banners","eccentric","sites"]]};
+const role=R[Q.get("role")]||R.producer;$("#role").textContent=role[0];$("#lead").textContent=role[1];
+const main=$("main"),end=$("#contact");role[2].forEach(i=>main.insertBefore(document.getElementById(i),end));
+
+const F={
+ p:["100+ проектов","выпустил с командой Eccentric Games: идеи, геймдизайн, ведение, страницы и маркетинг"],
+ t:["Топ-5","разработчиков Яндекс Игр: Eccentric Games на пятом месте из 18&nbsp;469 по числу оценок"],
+ y:["58 млн","запусков на YouTube Playables у пяти игр, выпущенных за время моей работы в Eccentric Games"],
+ d:["4 дня","на четыре игры: от прототипов до релизных сборок для Playgama"],
+ w:["5 игр за неделю","вышли на Playgama. Код, арт и звук делали ИИ-агенты"],
+ x:["10+ лет","делаю игры, приложения и сайты"],
+ m:["2 недели","от идеи 100 Miles до первой играбельной версии"]};
+const N={a:"ptyd",b:"tpwd",v:"xpty",g:"dwmp"};
+$("#facts").innerHTML=[...(N.a)].map(k=>`<div><dt>${F[k][0].replace("<","&lt;")}</dt><dd>${F[k][1]}</dd></div>`).join("");
+
+// видео
+const hero=$("#hero"),pb=$("#pause");hero.src=VIDEOS["100-miles"];
+pb.onclick=()=>{hero.dataset.stop=hero.paused?"":"1";hero.paused?hero.play():hero.pause()};
+hero.onplay=()=>pb.textContent="Пауза";hero.onpause=()=>pb.textContent="Играть";
+if(calm){hero.dataset.stop="1";pb.textContent="Играть"}
+new IntersectionObserver(e=>e.forEach(x=>{if(!x.isIntersecting)hero.pause();else if(!hero.dataset.stop)hero.play().catch(()=>{})}),{threshold:.15}).observe(hero);
+$$(".m[data-v]").forEach(m=>{const s=VIDEOS[m.dataset.v];if(!s)return;
+ const v=document.createElement("video");Object.assign(v,{muted:true,loop:true,playsInline:true,preload:"none",src:s});v.tabIndex=-1;v.setAttribute("aria-hidden","true");m.append(v);
+ v.onplaying=()=>v.classList.add("on");
+ const go=()=>v.play().catch(()=>{}),no=()=>{v.pause();v.classList.remove("on")},c=m.closest(".g");
+ if(canHover){c.addEventListener("mouseenter",go);c.addEventListener("mouseleave",no);c.addEventListener("focus",go);c.addEventListener("blur",no)}
+ else if(!calm)new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting?go():no()),{threshold:.65}).observe(m)});
+
+// картинки
+$$("[data-z]").forEach(b=>b.innerHTML=b.dataset.z.split(" ").map(n=>`<button class="zoom" type="button" aria-label="${b.dataset.a}, открыть крупно"><img src="assets/${n}.webp" alt="" loading="lazy"></button>`).join(""));
+const box=$("#box");document.addEventListener("click",e=>{const z=e.target.closest(".zoom");if(z){$("img",box).src=$("img",z).src;box.showModal()}else if(e.target.closest("dialog"))box.close()});
+
+// слайды Eccentric: листаются сами, пока их не тронули
+(()=>{const S=['01 03 04 08 11 14 16 19 20', '02 12 05 23 13 29 06 27 38', '18 26 28 36 40 41 42 47 24', '62 51 52 53 55 57 58 70 73'],sl=$("#sl"),sn=$("#sn"),n=S.length;let k=0,t=0,seen=false,off=calm;
+sl.innerHTML=S.map(s=>`<div class="s">${s.split(" ").map(i=>`<img src="assets/ecs-${i}.webp" alt="" loading="lazy" width="640" height="376">`).join("")}</div>`).join("");
+const go=i=>{k=(i+n)%n;sl.scrollTo({left:k*sl.clientWidth,behavior:calm?"instant":"smooth"})},hold=()=>{off=true;clearInterval(t);t=0},run=()=>{clearInterval(t);t=0;if(!off&&seen)t=setInterval(()=>go(k+1),4000)};
+$("#sp").onclick=()=>{hold();go(k-1)};$("#sx").onclick=()=>{hold();go(k+1)};
+sl.addEventListener("scroll",()=>{const i=Math.round(sl.scrollLeft/sl.clientWidth);sn.textContent=`${i+1} / ${n}`;if(off)k=i});
+["pointerdown","wheel","keydown"].forEach(e=>sl.addEventListener(e,x=>{if(e!=="wheel"||Math.abs(x.deltaX)>Math.abs(x.deltaY))hold()},{passive:true}));
+const b=$("#show");b.addEventListener("mouseenter",()=>{clearInterval(t);t=0});b.addEventListener("mouseleave",run);
+addEventListener("resize",()=>sl.scrollTo({left:k*sl.clientWidth,behavior:"instant"}));
+new IntersectionObserver(e=>{seen=e[0].isIntersecting;run()},{threshold:.4}).observe(b)})();
+
+// график роста каталога: точка = конец месяца
+(()=>{const P=$("#plot"),tip=$("#tip"),D=GROWTH,J=D.findIndex(d=>d[0]==="2023-09"),E=D.length-1,MN="Январь Февраль Март Апрель Май Июнь Июль Август Сентябрь Октябрь Ноябрь Декабрь".split(" ");
+const svg=document.createElementNS("http://www.w3.org/2000/svg","svg");svg.setAttribute("role","img");svg.setAttribute("aria-label","Число игр Eccentric Games на Яндексе: 6 в сентябре 2023, 82 в январе 2026");P.prepend(svg);
+const t=document.createElement("table");t.className="vh";t.innerHTML="<caption>Игр в каталоге</caption>"+D.filter((d,i)=>i===J||i===E||/-12$/.test(d[0])).map(d=>`<tr><th>${d[0]}</th><td>${d[1]}</td></tr>`).join("");P.append(t);
+let X,Y,W,H;
+function draw(){W=P.clientWidth;const sm=W<600,big=sm?64:Math.min(150,W*.1),l=sm?38:big*.62,rr=sm?62:big*.9,top=24;
+ H=sm?300:Math.min(470,Math.max(280,W*.34));const bot=H-34;
+ X=i=>l+(W-l-rr)*i/E;Y=v=>bot-(bot-top)*v/82;svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.setAttribute("height",H);
+ const p=(a,b)=>D.slice(a,b+1).map((d,i)=>(i?"L":"M")+X(a+i).toFixed(1)+" "+Y(d[1]).toFixed(1)).join("");
+ let s=`<line x1="${X(0)}" x2="${X(E)}" y1="${bot}" y2="${bot}" stroke="#1b1608" stroke-opacity=".35"/>`;
+ D.forEach((d,i)=>{if(/-01$/.test(d[0]))s+=`<text x="${X(i)}" y="${H-8}" text-anchor="middle">${d[0].slice(0,4)}</text>`});
+ s+=`<path d="${p(J,E)}L${X(E)} ${bot}L${X(J)} ${bot}Z" fill="#1b1608" fill-opacity=".1"/><path d="${p(0,J)}" fill="none" stroke="#1b1608" stroke-opacity=".45" stroke-width="2"/><path d="${p(J,E)}" fill="none" stroke="#1b1608" stroke-width="${sm?3:4}" stroke-linejoin="round" stroke-linecap="round"/>`;
+ const ly=Y(sm?34:30);
+ s+=`<line x1="${X(J)}" x2="${X(J)}" y1="${Y(6)}" y2="${ly}" stroke="#1b1608"/><text x="${X(J)}" y="${ly-10}" text-anchor="middle">${sm?"устроился в студию":"Октябрь 2023, устроился в студию"}</text>`;
+ [J,E].forEach(i=>s+=`<circle cx="${X(i)}" cy="${Y(D[i][1])}" r="7" fill="#1b1608" stroke="#ffc233" stroke-width="2"/>`);
+ s+=`<text class="n" style="font-size:${big*.8}px" x="${X(0)-8}" y="${bot}" text-anchor="end">6</text><text class="n" style="font-size:${big}px" x="${X(E)+12}" y="${top+big*.62}">82</text>`;
+ s+=`<g id="cur" opacity="0"><line y1="${top}" y2="${bot}" stroke="#1b1608" stroke-opacity=".6"/><circle r="6" fill="#1b1608" stroke="#ffc233" stroke-width="2"/></g>`;svg.innerHTML=s}
+draw();addEventListener("resize",draw);
+svg.addEventListener("pointermove",e=>{const b=svg.getBoundingClientRect(),x=e.clientX-b.left,i=Math.max(0,Math.min(E,Math.round((x-X(0))/(X(1)-X(0))))),d=D[i],c=$("#cur",svg);
+ c.setAttribute("opacity",1);c.setAttribute("transform",`translate(${X(i)} 0)`);$("circle",c).setAttribute("cy",Y(d[1]));
+ const n=d[1]-(i?D[i-1][1]:0);tip.textContent=`${MN[+d[0].slice(5)-1]} ${d[0].slice(0,4)}: ${d[1]} в каталоге`+(n?`, +${n} за месяц`:"");tip.style.opacity=1;
+ const w=tip.offsetWidth,q=X(i)-w-14;tip.style.transform=`translate(${Math.max(0,Math.min(W-w,q<0?X(i)+14:q))}px,${Math.max(0,Y(d[1])-52)}px)`});
+svg.addEventListener("pointerleave",()=>{tip.style.opacity=0;$("#cur",svg).setAttribute("opacity",0)})})();
+
 </script>
 </body>
 </html>
