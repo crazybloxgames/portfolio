@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Iurii Rudaev, game and content producer</title>
+<title>Iurii Rudaev, Digital Content Creator</title>
 <meta name="description" content="Games, concepts, ads and a studio run with AI agents. 100 Miles, Wall Smash Run, BallBlox Party, 100+ projects at Eccentric Games.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://crazybloxgames.github.io/portfolio/en.html">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Iurii Rudaev, game and content producer">
+<meta property="og:title" content="Iurii Rudaev, Digital Content Creator">
 <meta property="og:description" content="Games, concepts, ads and a studio run with AI agents. 100 Miles, Wall Smash Run, BallBlox Party, 100+ projects at Eccentric Games.">
-<meta property="og:image" content="https://crazybloxgames.github.io/portfolio/assets/og-en.jpg">
+<meta property="og:image" content="https://crazybloxgames.github.io/portfolio/assets/og-en.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
-<meta property="og:image:alt" content="Hands holding a planet made of keyboard keys. Iurii Rudaev, game and content producer">
+<meta property="og:image:alt" content="Hands holding a planet made of keyboard keys. Iurii Rudaev, Digital Content Creator">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="ru" href="https://crazybloxgames.github.io/portfolio/">
 <link rel="alternate" hreflang="en" href="https://crazybloxgames.github.io/portfolio/en.html">
@@ -172,6 +172,8 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 
 @media(max-width:385px){h1{font-size:14.4vw}}
 
+h1 #role{margin-top:.07em}
+
 </style>
 </head>
 <body>
@@ -198,7 +200,7 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 </div>
 
 <section id="about" class="w">
-<div class="head"><h2>About</h2><p>Producer and game designer with over ten years in games, apps and web. I take a project from market research and concept to release and promotion: game design, production planning, team management, store pages, ads and video.</p></div>
+<div class="head"><h2>About</h2><p id="bio">Digital content creator with over ten years in games, apps and web. I create and release digital content: games, videos, ad creatives, design and websites. I take the work from idea to publishing and promotion.</p></div>
 <dl class="exp">
 <div><dt>2026 – present</dt><dd><b>CrazyBlox</b>Founder, producer and game designer. Casual and multiplayer games for web and mobile stores.</dd></div>
 <div><dt>2026 – present</dt><dd><b>TrickyBit Studio</b>Game designer and producer. Casual HTML5 games on Yandex Games.</dd></div>
@@ -305,10 +307,12 @@ const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelecto
 const calm=matchMedia("(prefers-reduced-motion:reduce)").matches,canHover=matchMedia("(hover:hover) and (pointer:fine)").matches;
 
 const R={
- producer:["game & content producer","I take games from market research and concept to release and promotion. Over ten years in games, founder of CrazyBlox.",["miles","about","games","idea","eccentric","stack","banners","ads","sites"]],
+ main:["Digital Content Creator","Games, video, design & AI. Over ten years in games, founder of CrazyBlox.",["miles","about","games","idea","eccentric","stack","banners","ads","sites"]],
+ producer:["game producer","I take games from market research and concept to release and promotion. Over ten years in games, founder of CrazyBlox.",["miles","about","games","idea","eccentric","stack","banners","ads","sites"],
+  "Producer and game designer with over ten years in games, apps and web. I take a project from market research and concept to release and promotion: game design, production planning, team management, store pages, ads and video."],
  creative:["game ads & marketing","I create the videos, banners and pages that bring players in. Over ten years in games, including more than two as a game producer at Eccentric Games.",["miles","about","ads","banners","eccentric","games","sites","stack","idea"]],
  ai:["AI game production","A studio where AI agents handle code, art, sound and testing. I own the concepts, the briefs and quality control.",["miles","about","stack","games","idea","ads","banners","eccentric","sites"]]};
-const role=R[Q.get("role")]||R.producer;$("#role").textContent=role[0];$("#lead").textContent=role[1];
+const role=R[Q.get("role")]||R.main;if(role[3]){$("#bio").textContent=role[3];document.title=document.title.split(",")[0]+", "+role[0]}$("#role").textContent=role[0];$("#lead").textContent=role[1];
 const main=$("main"),end=$("#contact");role[2].forEach(i=>main.insertBefore(document.getElementById(i),end));
 
 $(".lg").addEventListener("click",e=>{const t=e.currentTarget;t.href=t.getAttribute("href").split(/[?#]/)[0]+location.search+location.hash});
