@@ -18,9 +18,9 @@
 <link rel="alternate" hreflang="ru" href="https://crazybloxgames.github.io/portfolio/">
 <link rel="alternate" hreflang="en" href="https://crazybloxgames.github.io/portfolio/en.html">
 <meta name="theme-color" content="#131618">
-<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="icon" href="assets/icon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="icon" href="assets/icon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="assets/icon-32.png?v=2" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-180.png?v=2">
 <link rel="preload" href="fonts/sofia-sans-extra-condensed-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Sofia;src:url(fonts/sofia-sans-extra-condensed-latin-wght-normal.woff2) format("woff2");font-weight:100 1000;font-display:swap}
@@ -28,7 +28,7 @@
 @font-face{font-family:Golos;src:url(fonts/golos-text-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
 @font-face{font-family:Golos;src:url(fonts/golos-text-cyrillic-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 :root{color-scheme:dark;--bg:#131618;--ink:#f3f0e8;--dim:#a9aaa4;--lamp:#ffc233;--soot:#1b1608;--gut:clamp(16px,4vw,64px);--gap:clamp(64px,9vw,136px);--d:Sofia,"Arial Narrow",Impact,sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(var(--bt,0px) + 72px);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Golos,system-ui,"Segoe UI",sans-serif;overflow-x:clip}
 img,video{display:block;width:100%;height:auto}figure,h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}
 a{color:inherit;text-decoration-color:var(--lamp);text-decoration-thickness:2px;text-underline-offset:.22em}a:hover{color:var(--lamp)}
@@ -50,6 +50,9 @@ main>section{padding-top:var(--gap)}
 @media(max-width:700px){.top{position:relative}.top .lg{position:absolute;right:0;top:calc(100% + 14px);min-height:44px;padding:9px 16px}}
 h1{font-size:clamp(58px,11.2vw,186px);padding:clamp(18px,2.2vw,36px) 0 clamp(18px,1.8vw,30px)}
 h1 span{display:block;color:var(--lamp)}.nb{white-space:nowrap}
+
+h1 .nm{color:inherit}.nm .io{font-style:normal;color:var(--lamp)}.nm .io b{font-weight:inherit;margin-left:.035em}.gp{display:inline-block;width:.7em;height:.61em;fill:var(--lamp);vertical-align:-.12em;margin:0 .018em}
+h1 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .kb{position:relative;max-width:2000px;margin:0 auto clamp(14px,1.6vw,28px)}
 .hands{position:relative;aspect-ratio:4/1;overflow:hidden;-webkit-mask:linear-gradient(#0000,#000 12%,#000 84%,#0000),linear-gradient(90deg,#0000,#000 5%,#000 95%,#0000);-webkit-mask-composite:source-in;mask:linear-gradient(#0000,#000 12%,#000 84%,#0000) intersect,linear-gradient(90deg,#0000,#000 5%,#000 95%,#0000)}
 .hands .in{position:absolute;top:0;left:0;width:100%;aspect-ratio:4/1}.hands .in>*{position:absolute;inset:0;width:100%;height:100%;display:block}
@@ -138,7 +141,8 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 @media(min-width:901px){.adw{display:grid;grid-template-columns:1fr 2.1fr;gap:clamp(24px,4vw,72px);align-items:start}}
-@media(max-width:900px){.adw>div:first-child{margin-bottom:24px}.head,.flagt,.e2{grid-template-columns:1fr}.facts,.exp{grid-template-columns:1fr 1fr}.sites{grid-template-columns:1fr 1fr}.sites>:first-child{grid-column:1/-1}@media(max-width:600px){body{font-size:16px}.games,.exp,.trend,.sites{grid-template-columns:1fr}.sites .m{height:56vw}
+@media(max-width:900px){.adw>div:first-child{margin-bottom:24px}.head,.flagt,.e2{grid-template-columns:1fr}.facts,.exp{grid-template-columns:1fr 1fr}.sites{grid-template-columns:1fr 1fr}.sites>:first-child{grid-column:1/-1}}
+@media(max-width:600px){body{font-size:16px}.games,.exp,.trend,.sites{grid-template-columns:1fr}.sites .m{height:56vw}
 .top>span,.top .xs{display:none}.top nav{flex:1;justify-content:space-between;gap:0}.facts{gap:22px 18px}.facts dd{font-size:15px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts dt{white-space:normal;font-size:clamp(38px,11.4vw,44px)}
 .ads{grid-template-columns:1fr;gap:28px}
 .ban .zoom,.ban .zoom:nth-child(-n+2){grid-column:span 3}.ban .zoom:nth-child(-n+3){grid-column:1/-1}
@@ -146,10 +150,29 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 @media(max-height:500px) and (min-width:601px){.s{grid-template-columns:repeat(4,1fr)}.s img:last-child{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
+
+.bar{position:fixed;z-index:20;inset:0 0 auto;padding-top:max(var(--bt,0px),env(safe-area-inset-top));background:#131618f5;border-bottom:1px solid #ffffff1f;transform:translateY(-101%);visibility:hidden;transition:transform .22s,visibility .22s}
+.bar.on{transform:none;visibility:visible}
+.bar .w{display:flex;align-items:center;gap:14px}.bar .home{flex:none;padding:8px 0;line-height:0}.bar .home img{width:30px;height:30px}
+.bar nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin-left:auto}.bar nav::-webkit-scrollbar{display:none}
+.bar nav a{flex:none;padding:12px 10px;font-size:16px;line-height:24px;text-decoration:none;white-space:nowrap}
+.bar nav a[aria-current]{color:var(--lamp);box-shadow:inset 0 -3px 0 var(--lamp)}.bar nav a:focus-visible,.bar .home:focus-visible{outline-offset:-3px}
+.bar nav .lg{color:var(--lamp);font-weight:600}
+
+.msg{position:fixed;z-index:19;right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));display:grid;justify-items:end;gap:10px;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .2s,transform .2s,visibility .2s}
+.msg.on{opacity:1;visibility:visible;transform:none}
+.msg button{display:flex;align-items:center;justify-content:center;gap:10px;min-width:56px;height:56px;padding:0 20px;border:0;border-radius:28px;background:var(--lamp);color:var(--soot);font:700 16px Golos,system-ui,sans-serif;cursor:pointer;box-shadow:0 0 0 3px #131618}.msg button:hover{background:#ffd266}
+.msg svg{width:28px;height:28px;flex:none}
+.ways{display:none;gap:8px}.msg.open .ways{display:grid}.ways a{padding:13px 22px;border-radius:26px;background:var(--ink);color:var(--soot);font-weight:700;font-size:17px;line-height:24px;text-align:center;text-decoration:none;box-shadow:0 0 0 3px #131618}.ways a:hover{background:#fff;color:var(--soot)}
+@media(max-width:700px){.bar .w{padding-right:0;gap:8px}.bar nav{margin-left:0;padding-right:var(--gut)}.bar nav .lg{display:none}.msg button{width:56px;padding:0}.msg button span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+@media(hover:none){.bar nav a:not([aria-current]):not(.lg):hover{color:inherit}.msg button:hover{background:var(--lamp)}}
+
+@media(max-width:600px){.ads{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--gut);margin:0 calc(var(--gut)*-1);padding:0 var(--gut);scrollbar-width:none}.ads::-webkit-scrollbar{display:none}.ads figure{flex:0 0 min(64vw,270px);scroll-snap-align:start}}
+
 </style>
 </head>
 <body>
-<header>
+<header id="start">
 <div class="w">
 <div class="top"><span>CrazyBlox Games</span><nav aria-label="Sections"><a href="#about">About</a><a href="#games">Games</a><a href="#eccentric">Career</a><a class="xs" href="#stack">Stack</a><a href="#banners">Art</a><a href="#ads">Video</a><a href="#contact">Contact</a><a class="lg" href="./" hreflang="ru" lang="ru" title="Russian version">RU</a></nav></div>
 <h1>Iurii Rudaev<span id="role"></span></h1>
@@ -269,6 +292,8 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 </section>
 </main>
 <footer class="w"><span>Iurii Rudaev, 2026</span><a href="?role=producer">Game design</a><a href="?role=creative">Game marketing</a><a href="?role=ai">AI production</a></footer>
+<div class="bar" id="bar"><div class="w"><a class="home" href="#start" aria-label="Back to top"><img src="assets/icon.svg?v=2" alt="" width="30" height="30"></a><nav aria-label="Quick menu"></nav></div></div>
+<div class="msg" id="msg"><div class="ways" id="ways"></div><button type="button" aria-expanded="false" aria-controls="ways"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-8l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="currentColor"/><path d="M7 11h.01M12 11h.01M17 11h.01" stroke="#ffc233" stroke-width="2.6" stroke-linecap="round"/></svg><span>Message me</span></button></div>
 <dialog id="box" aria-label="Image viewer"><img alt=""></dialog>
 <script>
 const VIDEOS={"100-miles": "video/100-miles.mp4", "wall-smash-run": "assets/v-wall-smash-run.mp4", "ballblox": "assets/v-ballblox.mp4", "kysh": "assets/v-kysh.mp4", "obby-prison": "video/obby-prison.mp4", "paper-plane-rings": "video/paper-plane-rings.mp4", "egg-tsunami": "video/egg-tsunami.mp4", "speed-gates": "video/speed-gates.mp4", "minecart": "video/minecart.mp4", "raft-runner": "video/raft-runner.mp4", "swipe-crush": "video/swipe-crush.mp4"};
@@ -302,6 +327,23 @@ $$(".m[data-v]").forEach(m=>{const s=VIDEOS[m.dataset.v];if(!s)return;
  const go=()=>v.play().catch(()=>{}),no=()=>{v.pause();v.classList.remove("on")},c=m.closest(".g");
  if(canHover){c.addEventListener("mouseenter",go);c.addEventListener("mouseleave",no);c.addEventListener("focus",go);c.addEventListener("blur",no)}
  else if(!calm)new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting?go():no()),{threshold:.65}).observe(m)});
+
+(()=>{const bar=$("#bar"),nav=$("nav",bar),msg=$("#msg"),btn=$("button",msg),top=$(".top"),ct=$("#contact"),H=document.documentElement;
+if(window.TelegramWebviewProxy&&!canHover)H.style.setProperty("--bt","44px");
+$("#ways").append(...$$(".ct div",ct).map(d=>{const a=$("a",d).cloneNode();a.textContent=$("dt",d).textContent;return a}).reverse());
+const L=$$("nav a",top).map(a=>a.cloneNode(true)),S=L.filter(a=>!a.matches(".lg")).map(a=>[a,$(a.getAttribute("href"))]).sort((x,y)=>x[1].compareDocumentPosition(y[1])&4?-1:1);
+S.forEach(([a])=>nav.append(a));const lg=L.find(a=>a.matches(".lg"));lg.onclick=e=>{e.preventDefault();$(".lg",top).click()};nav.append(lg);
+let cur=null,t=0,raf=0;const close=()=>{msg.classList.remove("open");btn.setAttribute("aria-expanded","false")};
+const rest=()=>msg.classList.toggle("on",scrollY>innerHeight*.6&&ct.getBoundingClientRect().top>innerHeight*.75);
+const upd=()=>{raf=0;bar.classList.toggle("on",top.getBoundingClientRect().bottom<0);
+ let n=null;const y=bar.offsetHeight+innerHeight*.25;S.forEach(([a,s])=>{if(s.getBoundingClientRect().top<y)n=a});if(scrollY+innerHeight>H.scrollHeight-4)n=S[S.length-1][0];
+ if(n!==cur){cur&&cur.removeAttribute("aria-current");cur=n;if(n){n.setAttribute("aria-current","true");nav.scrollTo({left:n.offsetLeft-nav.offsetLeft-(nav.clientWidth-n.offsetWidth)/2,behavior:calm?"instant":"smooth"})}}};
+addEventListener("scroll",()=>{raf=raf||requestAnimationFrame(upd);msg.classList.remove("on");close();clearTimeout(t);t=setTimeout(rest,450)},{passive:true});
+addEventListener("resize",upd);upd();rest();
+btn.onclick=()=>btn.setAttribute("aria-expanded",msg.classList.toggle("open"));
+document.addEventListener("click",e=>{if(!msg.contains(e.target))close()});addEventListener("keydown",e=>{if(e.key==="Escape"&&msg.matches(".open")){close();btn.focus()}})})();
+
+$$(".ads video").forEach((v,i,A)=>{v.addEventListener("play",()=>A.forEach(o=>o!==v&&o.pause()));new IntersectionObserver(e=>{if(!e[0].isIntersecting&&document.fullscreenElement!==v&&!v.webkitDisplayingFullscreen)v.pause()},{threshold:.2}).observe(v)});
 
 $$("[data-z]").forEach(b=>b.innerHTML=b.dataset.z.split(" ").map(n=>`<button class="zoom" type="button" aria-label="${b.dataset.a}, open full size"><img src="assets/${n}.webp" alt="" loading="lazy"></button>`).join(""));
 const box=$("#box");document.addEventListener("click",e=>{const z=e.target.closest(".zoom");if(z){$("img",box).src=$("img",z).src;box.showModal()}else if(e.target.closest("dialog"))box.close()});
