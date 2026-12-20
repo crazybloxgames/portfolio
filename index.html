@@ -3,17 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Юрий Рудаев, Digital-контент-креатор</title>
+<script>
+// язык: ?lang= → выбор на сайте → язык браузера; русская версия для ru/be/uk/kk, остальным en.html; роботов не переводим
+(()=>{const q=new URLSearchParams(location.search).get("lang");let s="";try{s=localStorage.lang||""}catch(e){}
+const l=q||s||(/^(ru|be|uk|kk)\b/i.test(navigator.language||"ru")?"ru":"en");
+if(document.documentElement.lang==="ru"&&l==="en"&&!/bot|crawl|spider|preview/i.test(navigator.userAgent))location.replace("en.html"+location.search+location.hash)})();
+</script>
+<title>Юрий Рудаев, Создатель цифрового контента</title>
 <meta name="description" content="Игры, концепции, реклама и студия с ИИ-агентами. 100 Miles, Wall Smash Run, BallBlox Party, 100+ проектов в Eccentric Games.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://crazybloxgames.github.io/portfolio/">
 <meta property="og:locale" content="ru_RU">
-<meta property="og:title" content="Юрий Рудаев, Digital-контент-креатор">
+<meta property="og:title" content="Юрий Рудаев, Создатель цифрового контента">
 <meta property="og:description" content="Игры, концепции, реклама и студия с ИИ-агентами. 100 Miles, Wall Smash Run, BallBlox Party, 100+ проектов в Eccentric Games.">
-<meta property="og:image" content="https://crazybloxgames.github.io/portfolio/assets/og-ru.jpg?v=6">
+<meta property="og:image" content="https://crazybloxgames.github.io/portfolio/assets/og-ru.jpg?v=7">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="627">
-<meta property="og:image:alt" content="Руки держат планету из клавиш. Юрий Рудаев, Digital-контент-креатор">
+<meta property="og:image:alt" content="Руки держат планету из клавиш. Юрий Рудаев, Создатель цифрового контента">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="ru" href="https://crazybloxgames.github.io/portfolio/">
 <link rel="alternate" hreflang="en" href="https://crazybloxgames.github.io/portfolio/en.html">
@@ -172,7 +178,7 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 /* узкие телефоны: имя не заходит под кнопку языка */
 @media(max-width:385px){h1{font-size:14.4vw}}
 /* хвост «р» в имени не касается второй строки */
-h1 #role{margin-top:.07em}
+h1 #role{margin-top:.07em}@media(min-width:901px){html[lang=ru] #role{font-size:.8em}}
 
 </style>
 </head>
@@ -200,7 +206,7 @@ h1 #role{margin-top:.07em}
 </div>
 
 <section id="about" class="w">
-<div class="head"><h2>Обо мне</h2><p id="bio">Digital-контент-креатор, больше десяти лет в играх, приложениях и вебе. Придумываю и выпускаю цифровой контент: игры, видео, рекламные креативы, дизайн и сайты. Веду работу от идеи до публикации и продвижения.</p></div>
+<div class="head"><h2>Обо мне</h2><p id="bio">Создатель цифрового контента, больше десяти лет в играх, приложениях и вебе. Придумываю и выпускаю игры, видео, рекламные креативы, дизайн и сайты. Веду работу от идеи до публикации и продвижения.</p></div>
 <dl class="exp">
 <div><dt>2026 – сейчас</dt><dd><b>CrazyBlox</b>Основатель, продюсер и геймдизайнер. Казуальные и мультиплеерные игры для веба и мобильных сторов.</dd></div>
 <div><dt>2026 – сейчас</dt><dd><b>TrickyBit Studio</b>Геймдизайнер и продюсер. Казуальные HTML5-игры на Яндекс Играх.</dd></div>
@@ -308,8 +314,8 @@ const calm=matchMedia("(prefers-reduced-motion:reduce)").matches,canHover=matchM
 
 // роль (без ?role= — креатор; ?role=producer|creative|ai): вторая строка заголовка, вступление, порядок блоков
 const R={
- main:["Digital-контент-креатор","Игры, видео, дизайн и ИИ. Больше десяти лет в играх, основатель студии CrazyBlox.",["miles","about","games","idea","eccentric","stack","banners","ads","sites"]],
- producer:["Digital-контент-креатор","Веду игры от анализа рынка и концепции до релиза и продвижения. Больше десяти лет в играх, основатель студии CrazyBlox.",["miles","about","games","idea","eccentric","stack","banners","ads","sites"],
+ main:["Создатель цифрового контента","Игры, видео, дизайн и ИИ. Больше десяти лет в играх, основатель студии CrazyBlox.",["miles","about","games","idea","eccentric","stack","banners","ads","sites"]],
+ producer:["Создатель цифрового контента","Веду игры от анализа рынка и концепции до релиза и продвижения. Больше десяти лет в играх, основатель студии CrazyBlox.",["miles","about","games","idea","eccentric","stack","banners","ads","sites"],
   "Продюсер и геймдизайнер, больше десяти лет в играх, приложениях и вебе. Веду проект от анализа рынка и концепции до релиза и продвижения: геймдизайн, план производства, работа с командой, страницы в сторах, реклама и видео."],
  creative:["реклама и маркетинг игр","Придумываю ролики, баннеры и страницы, по которым в игру заходят. Больше десяти лет в играх, два с лишним года был продюсером игр в Eccentric Games.",["miles","about","ads","banners","eccentric","games","sites","stack","idea"]],
  ai:["ИИ-продакшн игр","Студия, в которой код, арт, звук и тесты делают ИИ-агенты. Концепции, постановка задач и контроль качества.",["miles","about","stack","games","idea","ads","banners","eccentric","sites"]]};
@@ -317,7 +323,7 @@ const role=R[Q.get("role")]||R.main;if(role[3]){$("#bio").textContent=role[3];do
 const main=$("main"),end=$("#contact");role[2].forEach(i=>main.insertBefore(document.getElementById(i),end));
 
 // переключатель языка: сохраняет версию (?role=) и место на странице
-$(".lg").addEventListener("click",e=>{const t=e.currentTarget;t.href=t.getAttribute("href").split(/[?#]/)[0]+location.search+location.hash});
+$(".lg").addEventListener("click",e=>{const t=e.currentTarget,l=t.hreflang;try{localStorage.lang=l}catch(x){}Q.set("lang",l);t.href=t.getAttribute("href").split(/[?#]/)[0]+"?"+Q+location.hash});
 
 // цифры в шапке
 $("#facts").innerHTML=[

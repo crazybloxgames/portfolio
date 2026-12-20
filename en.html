@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+(()=>{const q=new URLSearchParams(location.search).get("lang");let s="";try{s=localStorage.lang||""}catch(e){}
+const l=q||s||(/^(ru|be|uk|kk)\b/i.test(navigator.language||"ru")?"ru":"en");
+if(document.documentElement.lang==="ru"&&l==="en"&&!/bot|crawl|spider|preview/i.test(navigator.userAgent))location.replace("en.html"+location.search+location.hash)})();
+</script>
 <title>Iurii Rudaev, Digital Content Creator</title>
 <meta name="description" content="Games, concepts, ads and a studio run with AI agents. 100 Miles, Wall Smash Run, BallBlox Party, 100+ projects at Eccentric Games.">
 <meta property="og:type" content="website">
@@ -172,7 +177,7 @@ footer{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:26px;padding-bottom:
 
 @media(max-width:385px){h1{font-size:14.4vw}}
 
-h1 #role{margin-top:.07em}
+h1 #role{margin-top:.07em}@media(min-width:901px){html[lang=ru] #role{font-size:.8em}}
 
 </style>
 </head>
@@ -315,7 +320,7 @@ const R={
 const role=R[Q.get("role")]||R.main;if(role[3]){$("#bio").textContent=role[3];document.title=document.title.split(",")[0]+", "+role[0]}$("#role").textContent=role[0];$("#lead").textContent=role[1];
 const main=$("main"),end=$("#contact");role[2].forEach(i=>main.insertBefore(document.getElementById(i),end));
 
-$(".lg").addEventListener("click",e=>{const t=e.currentTarget;t.href=t.getAttribute("href").split(/[?#]/)[0]+location.search+location.hash});
+$(".lg").addEventListener("click",e=>{const t=e.currentTarget,l=t.hreflang;try{localStorage.lang=l}catch(x){}Q.set("lang",l);t.href=t.getAttribute("href").split(/[?#]/)[0]+"?"+Q+location.hash});
 
 $("#facts").innerHTML=[
  ["Experience","100+ projects","released with the Eccentric Games team: ideas, game design, production, store pages and marketing"],
