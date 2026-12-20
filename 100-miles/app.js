@@ -6,7 +6,7 @@ const UI = {
   ru: {
     hook: 'Сто миль вниз по реке. Ночью спасает только огонь.',
     heroSub: 'Выживание на плоту с попутчиками: днём успей в лагерь до заката, ночью держись у костра, а на сотой миле зажги погасший маяк.',
-    contact: 'Связаться', scrollCue: 'Листай вниз — плот поплывёт ↓',
+    playDemo: 'Играть в демо', contact: 'Связаться', scrollCue: 'Листай вниз — плот поплывёт ↓',
     ofmiles: '/100 миль', toLh: 'миль до маяка', raftNav: 'Плот: тащи вдоль реки или жми ↑ ↓ — страница поплывёт следом', zoneGo: 'Зона', lhGo: 'Маяк · 100 миля', mapAria: 'Карта реки: плот плывёт вниз, пока листаешь', chapter: 'Глава',
     gpTag: 'Как играть', gpTitle: 'День на реке, ночь у костра',
     zonesTitle: '5 зон по 20 миль: лесной каньон, снежное ущелье, джунгли, каньон плотины, штормовой перевал',
@@ -20,7 +20,7 @@ const UI = {
   en: {
     hook: '100 miles downriver. At night, only fire keeps you alive.',
     heroSub: 'Raft survival with your crew: reach camp before sunset, stay by the fire at night, and relight the dead lighthouse at mile 100.',
-    contact: 'Contact us', scrollCue: 'Scroll down — the raft sets off ↓',
+    playDemo: 'Play the demo', contact: 'Contact us', scrollCue: 'Scroll down — the raft sets off ↓',
     ofmiles: '/100 mi', toLh: 'miles to the lighthouse', raftNav: 'Raft: drag it along the river or press ↑ ↓ — the page follows', zoneGo: 'Zone', lhGo: 'Lighthouse · mile 100', mapAria: 'River map: the raft drifts down as you scroll', chapter: 'Chapter',
     gpTag: 'Gameplay', gpTitle: 'Days on the river, nights by the fire',
     zonesTitle: '5 zones, 20 miles each: forest canyon, snow gorge, jungle, dam canyon, storm pass',
@@ -135,6 +135,7 @@ const st = { lit: false, raft: { r: 3, c: 0 }, miles: 0 };
 // ---------- сборка страницы ----------
 function render() {
   document.documentElement.lang = lang;
+  document.getElementById('demo').href = 'play/?lang=' + lang;
   document.querySelectorAll('[data-t]').forEach(e => { e.innerHTML = T()[e.dataset.t]; });
   document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === lang));
   $('#river').setAttribute('aria-label', T().mapAria);

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="theme-color" content="#071a22" />
+    <!-- PWA: «На экран Домой» opens the game without the address bar (iPhone has no Fullscreen API) -->
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="100 Miles" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+    <title>100 Miles</title>
+    <script type="module" crossorigin src="./assets/index-PB6Ax45b.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/i-video-AXgZr4fB.js">
+    <link rel="modulepreload" crossorigin href="./assets/loading-screen-DLbQLaB_.js">
+    <link rel="modulepreload" crossorigin href="./assets/emoji-icons-CllIhHQo.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-B7VFf-Kl.css">
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game" aria-label="100 Miles"></canvas>
+      <div id="loading" role="status">
+        <div class="loading-rays"></div><div class="loading-bubbles"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="loading-card">
+          <h1 class="loading-title">Собираем команду</h1>
+          <div class="loading-crew">
+            <div class="crew-card"><div class="crew-ava"><svg viewBox="0 0 64 64" width="66" height="66" aria-hidden="true"><rect x="16" y="24" width="32" height="28" rx="8" fill="#FFC98B" stroke="#1B1F3B" stroke-width="4"/><path d="M13 28C13 14 22 9 32 9S51 14 51 28Z" fill="#E8402A" stroke="#1B1F3B" stroke-width="4" stroke-linejoin="round"/><circle cx="32" cy="8" r="5" fill="#FF6B52" stroke="#1B1F3B" stroke-width="3"/><circle cx="25" cy="37" r="3" fill="#1B1F3B"/><circle cx="39" cy="37" r="3" fill="#1B1F3B"/><path d="M26 44Q32 48 38 44" fill="none" stroke="#1B1F3B" stroke-width="3" stroke-linecap="round"/></svg></div><b>Ты</b><em>ГОТОВ</em></div>
+            <div class="crew-card wait"><div class="crew-ava"><i></i><i></i><i></i></div><b>Бот собирается…</b><em>&nbsp;</em></div>
+            <div class="crew-card wait"><div class="crew-ava"><i></i><i></i><i></i></div><b>Бот собирается…</b><em>&nbsp;</em></div>
+          </div>
+          <div class="loading-note"></div>
+          <img class="loading-mark" src="./ui/crazyblox-games.webp" alt="CrazyBlox Games" width="1280" height="460" decoding="async" draggable="false" style="display:block;width:min(220px,40vw);height:auto;margin:6px auto 2px;opacity:.95" />
+          <div class="loading-row"><span class="loading-wait">Собираем команду…</span><b class="loading-pct">0%</b></div>
+          <div class="loading-track" role="progressbar" aria-label="Загрузка игры" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i class="loading-fill"></i></div>
+          <div class="loading-hint"></div><button type="button" hidden>Повторить</button>
+        </div>
+      </div>
+      <div id="hud" hidden></div>
+    </div>
+    <script>
+      // Module loading can fail before the game's own error handlers exist.
+      function showStartupError() {
+        const loading = document.querySelector('#loading');
+        if (!loading || loading.classList.contains('hidden') || loading.classList.contains('load-failed')) return;
+        const russian = navigator.language.toLowerCase().startsWith('ru');
+        const message = document.createElement('span');
+        message.textContent = russian ? 'Не удалось загрузить игру. Попробуй ещё раз.' : 'Could not load the game. Please try again.';
+        const retry = document.createElement('button');
+        retry.type = 'button';
+        retry.textContent = russian ? 'Повторить' : 'Retry';
+        retry.onclick = () => location.reload();
+        loading.classList.add('load-failed');
+        const mark = loading.querySelector('.loading-mark');
+        loading.replaceChildren(...(mark ? [mark] : []), message, retry);
+      }
+      window.addEventListener('error', showStartupError);
+      window.addEventListener('unhandledrejection', showStartupError);
+    </script>
+  </body>
+</html>
