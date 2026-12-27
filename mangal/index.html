@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<title>Мангалы «Привал»</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Три мангала: для похода, для машины и для дачи. Сравните размер, вес и комплект.">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;700&family=Sofia+Sans+Extra+Condensed:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--pine:#17352a;--ink:#14211b;--ember:#d8430f;--mist:#e3ebe4;--mut:#51625a}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Sofia Sans Extra Condensed","Arial Narrow",sans-serif;font-weight:800;line-height:1;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,7vw,84px)}h2{font-size:clamp(36px,4.6vw,56px)}h3{font-size:36px}p{margin:0}
+img{display:block;max-width:100%}a{color:inherit}
+.w{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}.band{padding-block:clamp(44px,6vw,84px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 22px;border:0;border-radius:6px;background:var(--ember);color:#fff;font:700 16px/1.2 "Golos Text",sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#b9370a}.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid #ffb020;outline-offset:2px}
+header{position:sticky;top:0;z-index:5;background:var(--pine);color:#fff}
+header .w{display:flex;align-items:center;gap:26px;height:60px}header b{font:800 30px/1 "Sofia Sans Extra Condensed",sans-serif;margin-right:auto}
+header nav{display:flex;gap:26px}header a{text-decoration:none;padding:12px 0}
+.hero{position:relative;color:#fff;background:var(--pine);min-height:min(660px,86vh);display:flex;align-items:flex-end}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 50%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c1f18e8 0,#0c1f18a0 42%,#0c1f1800 72%)}
+.hero .w{position:relative;z-index:1;width:100%;padding-block:56px}.hero p{max-width:22em;margin:16px 0 26px;font-size:18px}
+.hero h1{max-width:6.2em}.trips{display:flex;flex-wrap:wrap;gap:10px}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:34px}
+.card{display:flex;flex-direction:column}.card img{aspect-ratio:1;object-fit:cover;width:100%;border-radius:6px}
+.card.on img{outline:4px solid var(--ember);outline-offset:3px}
+.card h3{margin:18px 0 4px}.card .k{list-style:none;margin:16px 0;padding:0}.k li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #d4ddd6}.k b{text-align:right}
+.price{font:800 38px/1 "Sofia Sans Extra Condensed",sans-serif;margin:auto 0 14px}.acts{display:grid;gap:10px}
+.mist{background:var(--mist)}.pine{background:var(--pine);color:#fff}
+table{width:100%;border-collapse:collapse;margin-top:28px;table-layout:fixed}th,td{padding:13px 10px;text-align:left;border-bottom:1px solid #b9c8bd;vertical-align:top}
+thead th{font:800 28px/1 "Sofia Sans Extra Condensed",sans-serif}tbody th{font-weight:500;color:var(--mut)}td{font-weight:500}
+.trunks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:32px}
+.trunk{position:relative;aspect-ratio:100/80;background:#24493b;border:2px solid #6f9383;border-radius:14px 14px 5px 5px}
+.trunk i{position:absolute;left:3%;bottom:4%;background:var(--ember);border-radius:3px}
+.trunks p{margin-top:12px}.trunks strong{display:block;font-size:18px}
+.kits{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:26px}.kits ul{margin:12px 0 0;padding-left:20px}
+.ask{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px)}form{display:grid;gap:14px}label{display:grid;gap:6px;font-weight:500}
+input,select,textarea{font:16px/1.4 "Golos Text",sans-serif;color:var(--ink);background:#fff;padding:12px;border:1px solid #7f9187;border-radius:6px;width:100%;min-height:48px}
+#ok{font-weight:700}#log{background:#0f261d;color:#d5e8dc;border-radius:6px;padding:16px;margin:18px 0 0;font:14px/1.5 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;min-height:120px}
+footer{background:#0f261d;color:#d5e8dc;padding-block:26px 30px;font-size:14px}
+#bar{display:none}
+dialog{border:0;border-radius:10px;padding:26px;max-width:440px;width:calc(100% - 32px);color:var(--ink)}dialog::backdrop{background:#0c1f18b0}dialog p{margin:12px 0 18px;overflow-wrap:anywhere}
+@media(max-width:760px){
+ header nav{display:none}.hero{min-height:0;display:block}.hero>img{position:static;height:300px;object-position:85% 60%}.hero::after{display:none}.hero .w{padding-block:26px 32px}
+ .trips .btn{flex:1 1 100%}.cards,.trunks,.ask{grid-template-columns:minmax(0,1fr)}.trunk{max-width:300px}.kits{grid-template-columns:minmax(0,1fr)}
+ table{font-size:13px}th,td{padding:10px 4px;hyphens:auto}thead td{width:24%}thead th{font-size:23px}footer{padding-bottom:96px}
+ #bar{position:fixed;inset:auto 0 0;z-index:6;display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));box-shadow:0 -2px 14px #0003}#bar b{display:block;line-height:1.2}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="w"><b>Привал</b><nav><a class="n" href="#models">Модели</a><a class="n" href="#compare">Сравнение</a><a class="n" href="#ask">Вопрос</a></nav></div></header>
+<section class="hero"><img src="img/hero.jpg" alt="Мангал с шашлыком на берегу озера, рядом открытый багажник"><div class="w"><h1>Мангал под вашу поездку</h1><p>Три модели: для рюкзака, для багажника и для дачи. Как едете вы?</p><div class="trips" id="trips"></div></div></section>
+<main>
+<section class="band" id="models"><div class="w"><h2>Три модели</h2><div class="cards" id="cards"></div></div></section>
+<section class="band mist" id="compare"><div class="w"><h2>Чем они отличаются</h2><table id="table"></table></div></section>
+<section class="band pine" id="trunk"><div class="w"><h2>Сколько места займёт в багажнике</h2><p style="margin-top:12px">Вид сверху. Пол багажника 100 × 80 см, мангалы сложены, масштаб соблюдён.</p><div class="trunks" id="trunks"></div></div></section>
+<section class="band"><div class="w"><h2>Что в коробке</h2><div class="kits" id="kits"></div></div></section>
+<section class="band mist" id="ask"><div class="w ask"><div><h2>Спросите менеджера</h2><p style="margin-top:14px">Напишите, куда ездите и сколько вас обычно. Менеджер увидит, о какой модели вопрос.</p></div>
+<form id="form"><label for="fm">Модель<select id="fm"></select></label><label for="fc">Телефон или Telegram<input id="fc" required autocomplete="off"></label><label for="fq">Вопрос<textarea id="fq" rows="3" required></textarea></label><button class="btn">Отправить вопрос</button><p id="ok" role="status"></p></form></div></section>
+<section class="band" id="check"><div class="w"><h2>Проверка для заказчика</h2><p style="margin-top:12px;max-width:44em">Здесь видно, что уйдёт в Яндекс Метрику. Нажмите «Купить» или задайте вопрос: у события будет код модели и рекламные метки. Двойное нажатие засчитается один раз.</p><p style="margin-top:14px"><a class="btn line" id="utm" href="?utm_source=yandex&utm_campaign=demo">Открыть с рекламной меткой</a></p><div id="log" aria-live="polite"></div></div></section>
+</main>
+<footer><div class="w">Демонстрационная страница CrazyBlox. Марка, модели, цены и характеристики вымышлены, фотографии созданы нейросетью. Данные из формы никуда не отправляются.</div></footer>
+<div id="bar"><span><b id="bn"></b><span id="bp"></span></span><button class="btn" data-buy="">Купить</button></div>
+<dialog id="dlg"><h3 id="dt"></h3><p id="dx"></p><button class="btn" id="dc">Понятно</button></dialog>
+<script src="models.js"></script>
+<script>{
+const $=i=>document.getElementById(i),rub=n=>n.toLocaleString('ru-RU')+' ₽',cm=a=>a.join(' × ')+' см',kg=n=>String(n).replace('.',',')+' кг',by=id=>MODELS.find(m=>m.id===id);
+// рекламные метки: берём из адреса и помним, пока открыта вкладка
+const store={get(){try{return JSON.parse(sessionStorage.getItem('utm')||'{}')}catch{return{}}},set(v){try{sessionStorage.setItem('utm',JSON.stringify(v))}catch{}}};
+let utm=store.get();const now={};for(const[k,v]of new URLSearchParams(location.search))if(/^utm_|^yclid$/.test(k))now[k]=v;if(Object.keys(now).length){utm=now;store.set(utm)}
+let cur=by('bereg');const last={},lines=[];
+function track(goal,model){const key=goal+model,t=Date.now();if(t-(last[key]||0)<1500)return false;last[key]=t;const data={model,...utm};if(METRIKA_ID&&window.ym)ym(METRIKA_ID,'reachGoal',goal,data);lines.unshift(new Date().toLocaleTimeString('ru-RU')+'  '+goal+'  '+JSON.stringify(data));$('log').textContent=lines.slice(0,8).join('\n');return true}
+$('log').textContent='Событий пока нет.'+(Object.keys(utm).length?'\nМетки сохранены: '+JSON.stringify(utm):'');
+$('trips').innerHTML=MODELS.map(m=>`<button class="btn" data-pick="${m.id}">${m.trip}</button>`).join('');
+$('cards').innerHTML=MODELS.map(m=>`<article class="card" id="m-${m.id}"><img src="img/${m.id}.jpg" alt="Мангал «${m.name}» в деле" loading="lazy"><h3>${m.name}</h3><p>${m.forWhom}</p><ul class="k"><li>Шампуров <b>${m.skewers}</b></li><li>Сложен <b>${cm(m.fold)}</b></li><li>Вес <b>${kg(m.weight)}</b></li></ul><p class="price">${rub(m.price)}</p><div class="acts"><button class="btn" data-buy="${m.id}">Купить «${m.name}»</button><button class="btn line" data-ask="${m.id}">Задать вопрос</button></div></article>`).join('');
+const rows=[['Как везти',m=>m.carry],['В работе, см',m=>m.open.join(' × ')],['Сложен, см',m=>m.fold.join(' × ')],['Вес',m=>kg(m.weight)],['Шампуры',m=>m.skewers],['Сталь',m=>m.steel],['Сборка',m=>m.time],['Цена',m=>rub(m.price)]];
+$('table').innerHTML=`<thead><tr><td></td>${MODELS.map(m=>`<th scope="col">${m.name}</th>`).join('')}</tr></thead><tbody>${rows.map(([n,f])=>`<tr><th scope="row">${n}</th>${MODELS.map(m=>`<td>${f(m)}</td>`).join('')}</tr>`).join('')}</tbody>`;
+$('trunks').innerHTML=MODELS.map(m=>`<div><div class="trunk"><i style="width:${m.fold[0]/TRUNK[0]*100}%;height:${m.fold[1]/TRUNK[1]*100}%"></i></div><p><strong>${m.name}: ${Math.round(m.fold[0]*m.fold[1]/TRUNK[0]/TRUNK[1]*100)}% пола</strong>Высота в сложенном виде ${m.fold[2]} см</p></div>`).join('');
+$('kits').innerHTML=MODELS.map(m=>`<div><h3>${m.name}</h3><ul>${m.kit.map(k=>`<li>${k}</li>`).join('')}</ul></div>`).join('');
+$('fm').innerHTML=MODELS.map(m=>`<option value="${m.id}">${m.name}</option>`).join('');
+function pick(id){cur=by(id);for(const m of MODELS)$('m-'+m.id).classList.toggle('on',m===cur);$('bn').textContent=cur.name;$('bp').textContent=rub(cur.price);$('fm').value=id}
+pick('bereg');$('m-bereg').classList.remove('on');
+const go=id=>$(id).scrollIntoView({block:'start'});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-pick],[data-buy],[data-ask]');if(!b)return;const d=b.dataset;
+ if(d.pick){pick(d.pick);track('pick_model',d.pick);go('m-'+d.pick)}
+ else if(d.ask){pick(d.ask);go('ask');$('fc').focus({preventScroll:true})}
+ else{const m=by(d.buy||cur.id);pick(m.id);if(!track('buy_click',m.id))return;const u=new URL(m.buy);for(const k in utm)u.searchParams.set(k,utm[k]);$('dt').textContent=`«${m.name}», ${rub(m.price)}`;$('dx').textContent='Это демо. На рабочем сайте здесь откроется страница покупки: '+u.href;$('dlg').showModal()}});
+$('dc').onclick=()=>$('dlg').close();$('fm').onchange=e=>pick(e.target.value);
+$('form').onsubmit=e=>{e.preventDefault();if(!track('question_sent',cur.id))return;$('ok').textContent=`Готово. В демо вопрос никуда не ушёл, на рабочем сайте менеджер получит его с пометкой «${cur.name}».`;$('fc').value=$('fq').value=''};
+}</script></body></html>
